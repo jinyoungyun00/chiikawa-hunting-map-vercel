@@ -867,6 +867,8 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
         );
         if (fc === "EXPIRED") {
           res = { result: "EXPIRED", message: "\uACB0\uC81C \uC2DC\uAC04\uC774 \uB9CC\uB8CC\uB418\uC5C8\uC2B5\uB2C8\uB2E4." };
+        } else if (fc === "TOSS_WINDOW_ERROR") {
+          res = { result: "WINDOW_ERROR", message: pg.failureMessage };
         } else if (fc === "PAY_PROCESS_CANCELED") {
           res = { result: "USER_CANCELED", message: "\uACB0\uC81C\uB97C \uCDE8\uC18C\uD558\uC168\uC2B5\uB2C8\uB2E4. \uB9CC\uB8CC \uC804\uAE4C\uC9C0 \uB2E4\uC2DC \uACB0\uC81C\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4." };
         } else if (order.order_status === "PAYMENT_PENDING") {
@@ -1197,6 +1199,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     route("GET", "/api/orders/{order_id}", "user", (ctx, { order_id }) => [200, { order: orderView(ctx.db, getOrderFor(ctx, order_id), true) }]);
     route("POST", "/api/orders/{order_id}/payments", "user", async (ctx, { order_id }) => {
       const { db } = ctx;
+      const provider = ctx.body.provider === "TOSS" ? "TOSS" : "MOCK";
       let o = getOrderFor(ctx, order_id);
       if (o.user_id !== ctx.user.user_id) throw new ApiError(403, "FORBIDDEN", "\uC8FC\uBB38\uC790 \uBCF8\uC778\uB9CC \uACB0\uC81C\uD560 \uC218 \uC788\uC2B5\uB2C8\uB2E4.");
       if (o.order_status !== "PAYMENT_PENDING") {
@@ -1217,7 +1220,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
           throw new ApiError(409, "ALREADY_PAID", "\uC774\uBBF8 \uACB0\uC81C\uAC00 \uC644\uB8CC\uB41C \uC8FC\uBB38\uC785\uB2C8\uB2E4.");
         }
         const n = db.scalar("SELECT COUNT(*) FROM payments WHERE order_id=?", [o.order_id]);
-        const pgOrderId2 = `${o.order_number}-P${n + 1}`;
+        const pgOrderId2 = `${o.order_number}-P${n + 1}` + (provider === "TOSS" ? `-${randomHex(4)}` : "");
         const t = iso();
         const pid2 = db.run(
           "INSERT INTO payments(order_id,pg_order_id,amount,payment_status,created_at,updated_at) VALUES(?,?,?,?,?,?)",
@@ -1229,6 +1232,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       const orderName = items[0].product_name + (items.length > 1 ? ` \uC678 ${items.length - 1}\uAC74` : "");
       const base = ctx.origin;
       const [code, res] = await ctx.pgCall("POST", "/pg-api/v1/checkouts", {
+        provider,
         orderId: pgOrderId,
         amount: o.total_amount,
         orderName,
@@ -1244,7 +1248,30 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
         "UPDATE payments SET pg_transaction_id=?, payment_status='PENDING', updated_at=? WHERE payment_id=?",
         [res.paymentKey, iso(), pid]
       ));
-      return [201, { payment_id: pid, pg_order_id: pgOrderId, amount: o.total_amount, checkout_url: res.checkoutUrl }];
+      return [201, { payment_id: pid, pg_order_id: pgOrderId, amount: o.total_amount, order_name: orderName, checkout_url: res.checkoutUrl }];
+    });
+    const getTossPayment = (ctx) => {
+      const pay = ctx.db.get("SELECT p.*, o.user_id FROM payments p JOIN orders o ON o.order_id=p.order_id WHERE p.pg_order_id=?", [reqStr(ctx.body, "orderId", "orderId", 64)]);
+      if (!pay || pay.user_id !== ctx.user.user_id || !pay.pg_transaction_id) throw new ApiError(404, "PAYMENT_NOT_FOUND", "\uACB0\uC81C \uC815\uBCF4\uB97C \uCC3E\uC744 \uC218 \uC5C6\uC2B5\uB2C8\uB2E4.");
+      return pay;
+    };
+    route("POST", "/api/payments/toss/confirm", "user", async (ctx) => {
+      const pay = getTossPayment(ctx);
+      const [code, pg] = await ctx.pgCall("POST", `/pg-api/v1/toss/${pay.pg_transaction_id}/confirm`, {
+        paymentKey: reqStr(ctx.body, "paymentKey", "paymentKey", 200),
+        amount: reqInt(ctx.body, "amount", "\uACB0\uC81C \uAE08\uC561", 1)
+      });
+      if (code !== 200) throw new ApiError(code, pg.error?.code || "TOSS_ERROR", pg.error?.message || "\uACB0\uC81C \uC2B9\uC778\uC5D0 \uC2E4\uD328\uD588\uC2B5\uB2C8\uB2E4.");
+      const res = await syncPayment(ctx, pay.pg_transaction_id, "toss-confirm");
+      res.order = orderView(ctx.db, res.order);
+      return [200, res];
+    });
+    route("POST", "/api/payments/toss/abort", "user", async (ctx) => {
+      const pay = getTossPayment(ctx);
+      await ctx.pgCall("POST", `/pg-api/v1/toss/${pay.pg_transaction_id}/abort`, { code: ctx.body.code, message: ctx.body.message });
+      const res = await syncPayment(ctx, pay.pg_transaction_id, "toss-fail");
+      res.order = orderView(ctx.db, res.order);
+      return [200, res];
     });
     route("POST", "/api/payments/confirm", "user", async (ctx) => {
       const key = reqStr(ctx.body, "paymentKey", "paymentKey", 100);
@@ -1610,27 +1637,78 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     }
     return due.length;
   }
+  async function tossApi(action, body) {
+    let res, data;
+    try {
+      res = await fetch("/api/toss" + (action ? `?action=${action}` : ""), action ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+      data = await res.json();
+    } catch {
+      throw new ApiError(502, "TOSS_SERVER_UNAVAILABLE", "\uD1A0\uC2A4 \uACB0\uC81C \uC11C\uBC84\uC5D0 \uC5F0\uACB0\uD558\uC9C0 \uBABB\uD588\uC2B5\uB2C8\uB2E4. \uC7A0\uC2DC \uD6C4 \uB2E4\uC2DC \uC2DC\uB3C4\uD574 \uC8FC\uC138\uC694.");
+    }
+    if (!res.ok) throw new ApiError(res.status, data.error?.code || "TOSS_ERROR", data.error?.message || "\uD1A0\uC2A4\uD398\uC774\uBA3C\uCE20 \uC694\uCCAD\uC5D0 \uC2E4\uD328\uD588\uC2B5\uB2C8\uB2E4.");
+    return data;
+  }
+  function abortTx(pg, key, code, message) {
+    pg.run("UPDATE pg_transactions SET status='ABORTED', failure_code=?, failure_message=? WHERE payment_key=? AND status='READY'", [code, message, key]);
+  }
   function registerPgRoutes(route) {
+    route("POST", "/pg-api/v1/toss/{key}/confirm", "pg", async (ctx, { key }) => {
+      const tx = getTx(ctx.pg, key);
+      if (tx.provider !== "TOSS" || tx.status !== "READY") return [200, txPublic(tx)];
+      const { paymentKey, amount } = ctx.body;
+      if (amount !== tx.requested_amount) {
+        // \uC2B9\uC778 \uC804\uC5D0 \uB9C9\uC73C\uBBC0\uB85C \uACB0\uC81C\uAC00 \uC77C\uC5B4\uB098\uC9C0 \uC54A\uB294\uB2E4.
+        abortTx(ctx.pg, key, "AMOUNT_MISMATCH", `\uACB0\uC81C \uAE08\uC561 \uBD88\uC77C\uCE58 (\uC8FC\uBB38 ${tx.requested_amount}\uC6D0 / \uC694\uCCAD ${amount}\uC6D0). \uC2B9\uC778\uD558\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.`);
+        return [200, txPublic(getTx(ctx.pg, key))];
+      }
+      try {
+        const p = await tossApi("confirm", { paymentKey, orderId: tx.merchant_order_id, amount: tx.requested_amount });
+        if (p.status !== "DONE") throw new ApiError(409, "TOSS_NOT_DONE", `\uACB0\uC81C\uAC00 \uC644\uB8CC\uB418\uC9C0 \uC54A\uC740 \uC0C1\uD0DC\uC785\uB2C8\uB2E4 (${p.status}).`);
+        ctx.pg.run(
+          "UPDATE pg_transactions SET status='DONE', approved_amount=?, method=?, approved_at=?, toss_payment_key=? WHERE payment_key=?",
+          [p.totalAmount, p.easyPay || p.method, iso(Date.parse(p.approvedAt)), p.paymentKey, key]
+        );
+      } catch (e) {
+        // \uD1B5\uC2E0\u00B7\uC11C\uBC84 \uC624\uB958\uB294 \uC2B9\uC778 \uC5EC\uBD80\uB97C \uC54C \uC218 \uC5C6\uC73C\uBBC0\uB85C \uC2E4\uD328\uB85C \uD655\uC815\uD558\uC9C0 \uC54A\uACE0 \uC0C8\uB85C\uACE0\uCE68\uC73C\uB85C \uB2E4\uC2DC \uD655\uC778\uD558\uAC8C \uB454\uB2E4.
+        const unsure = !(e instanceof ApiError) || e.status >= 500 || e.status === 401 || e.status === 429 || e.code === "IDEMPOTENT_REQUEST_PROCESSING";
+        if (unsure) throw e;
+        abortTx(ctx.pg, key, e.code, e.message);
+      }
+      return [200, txPublic(getTx(ctx.pg, key))];
+    });
+    route("POST", "/pg-api/v1/toss/{key}/abort", "pg", (ctx, { key }) => {
+      const tx = getTx(ctx.pg, key);
+      if (tx.provider === "TOSS") abortTx(ctx.pg, key, String(ctx.body.code || "PAY_PROCESS_ABORTED").slice(0, 100), String(ctx.body.message || "\uACB0\uC81C\uAC00 \uC644\uB8CC\uB418\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.").slice(0, 300));
+      return [200, txPublic(getTx(ctx.pg, key))];
+    });
     route("POST", "/pg-api/v1/checkouts", "pg", (ctx) => {
       const b = ctx.body;
       const key = ctx.pg.tx((pg) => {
         if (pg.get("SELECT 1 FROM pg_transactions WHERE merchant_order_id=?", [b.orderId])) {
           throw new ApiError(409, "DUPLICATED_ORDER_ID", "\uC774\uBBF8 \uC0AC\uC6A9\uB41C \uC8FC\uBB38\uBC88\uD638\uC785\uB2C8\uB2E4.");
         }
-        const key2 = "tpk_" + randomHex(12);
+        const toss = b.provider === "TOSS";
+        const key2 = (toss ? "toss_" : "tpk_") + randomHex(12);
         pg.run(
           `INSERT INTO pg_transactions(payment_key,merchant_order_id,order_name,requested_amount,status,success_url,
-              fail_url,close_url,created_at) VALUES(?,?,?,?,?,?,?,?,?)`,
-          [key2, b.orderId, b.orderName ?? null, parseInt(b.amount, 10), "READY", b.successUrl, b.failUrl, b.closeUrl ?? null, iso()]
+              fail_url,close_url,created_at,provider) VALUES(?,?,?,?,?,?,?,?,?,?)`,
+          [key2, b.orderId, b.orderName ?? null, parseInt(b.amount, 10), "READY", b.successUrl, b.failUrl, b.closeUrl ?? null, iso(), toss ? "TOSS" : "MOCK"]
         );
         return key2;
       });
       return [200, { paymentKey: key, checkoutUrl: `/pg/checkout/${key}` }];
     });
     route("GET", "/pg-api/v1/payments/{key}", "pg", (ctx, { key }) => [200, txPublic(getTx(ctx.pg, key))]);
-    route("POST", "/pg-api/v1/payments/{key}/cancel", "pg", (ctx, { key }) => {
+    route("POST", "/pg-api/v1/payments/{key}/cancel", "pg", async (ctx, { key }) => {
       if (ctx.header("X-Mock-Simulate") === "CANCEL_FAIL") {
         throw new ApiError(500, "PG_CANCEL_FAILED", "[\uBAA8\uC758] \uCE74\uB4DC\uC0AC \uC751\uB2F5 \uC9C0\uC5F0\uC73C\uB85C \uCDE8\uC18C\uC5D0 \uC2E4\uD328\uD588\uC2B5\uB2C8\uB2E4.");
+      }
+      const cur = getTx(ctx.pg, key);
+      if (cur.provider === "TOSS" && cur.status === "DONE") {
+        const p = await tossApi("cancel", { paymentKey: cur.toss_payment_key, cancelReason: ctx.body.cancelReason });
+        if (p.status !== "CANCELED") throw new ApiError(502, "PG_CANCEL_FAILED", `\uD1A0\uC2A4\uD398\uC774\uBA3C\uCE20 \uCDE8\uC18C\uAC00 \uC644\uB8CC\uB418\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4 (${p.status}).`);
+        ctx.pg.run("UPDATE pg_transactions SET status='CANCELED', canceled_at=?, cancel_id=? WHERE payment_key=?", [iso(), p.cancelId, key]);
+        return [200, { ...txPublic(getTx(ctx.pg, key)), cancelId: p.cancelId }];
       }
       const cid = ctx.pg.tx((pg) => {
         const tx = getTx(pg, key);
@@ -1668,7 +1746,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       const card = ctx.body.card || "\uBAA8\uC758\uCE74\uB4DC";
       const redirect = ctx.pg.tx((pg) => {
         const tx = getTx(pg, key);
-        if (tx.status !== "READY") throw new ApiError(409, "ALREADY_PROCESSED_PAYMENT", `\uC774\uBBF8 \uCC98\uB9AC\uB41C \uACB0\uC81C\uCC3D\uC785\uB2C8\uB2E4 (${tx.status}).`);
+        if (tx.provider === "TOSS" || tx.status !== "READY") throw new ApiError(409, "ALREADY_PROCESSED_PAYMENT", `\uC774\uBBF8 \uCC98\uB9AC\uB41C \uACB0\uC81C\uCC3D\uC785\uB2C8\uB2E4 (${tx.status}).`);
         const t = iso();
         const q = { paymentKey: key, orderId: tx.merchant_order_id };
         let redirect2;
@@ -1692,7 +1770,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       return [200, { redirectUrl: redirect }];
     });
     route("POST", "/pg-api/dev/webhooks/{key}/resend", "admin", (ctx, { key }) => {
-      getTx(ctx.pg, key);
+      if (getTx(ctx.pg, key).provider === "TOSS") throw new ApiError(409, "NOT_SUPPORTED", "\uD1A0\uC2A4 \uACB0\uC81C\uB294 \uBAA8\uC758 \uC6F9\uD6C5\uC744 \uBCF4\uB0B4\uC9C0 \uC54A\uC2B5\uB2C8\uB2E4.");
       const times = parseInt(ctx.body.times || 1, 10) || 1;
       ctx.pg.tx((pg) => {
         for (let i = 0; i < times; i++) scheduleWebhook(pg, key, "PAYMENT_STATUS_CHANGED", 200 + i * 100, true);
@@ -1756,6 +1834,10 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       this.pg = new Db(this.SQL, pgBytes);
       this.db.exec(APP_SCHEMA);
       this.pg.exec(PG_SCHEMA);
+      if (!this.pg.all("PRAGMA table_info(pg_transactions)").some((c) => c.name === "provider")) {
+        this.pg.exec("ALTER TABLE pg_transactions ADD COLUMN provider TEXT NOT NULL DEFAULT 'MOCK'; ALTER TABLE pg_transactions ADD COLUMN toss_payment_key TEXT;");
+        this.pg.dirty = true;
+      }
       let fresh = !appBytes || !pgBytes;
       if (this.db.scalar("SELECT COUNT(*) FROM users") === 0) {
         await seed(this.db);
@@ -1763,7 +1845,10 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
         this.log("\uC0D8\uD50C \uB370\uC774\uD130 \uC0DD\uC131 \uC644\uB8CC (\uAD00\uB9AC\uC790 admin@chiikawa.test / admin1234, \uD68C\uC6D0 demo@chiikawa.test / demo1234)");
       }
       if (fresh) this.persist(true);
-      else this.db.dirty = this.pg.dirty = false;
+      else {
+        this.persist();
+        this.db.dirty = this.pg.dirty = false;
+      }
     }
     persist(force = false) {
       if (!force && !this.db.dirty && !this.pg.dirty) return;
@@ -2251,7 +2336,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       return null;
     }
     const map = L.map(el, { zoomControl: true, attributionControl: true }).setView(center, zoom);
-    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", { maxZoom: 19, attribution: "Tiles &copy; Esri" }).addTo(map);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", { maxZoom: 19, maxNativeZoom: 13, attribution: "Tiles &copy; Esri" }).addTo(map);
     S.maps.push(map);
     return map;
   }
@@ -2460,6 +2545,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       <div class="sum-row total"><span>\uCD1D \uACB0\uC81C \uAE08\uC561</span><span id="s-total"></span></div>
       <div class="small muted" style="margin-top:6px">\uCD5C\uC885 \uAE08\uC561\uC740 \uC11C\uBC84\uC5D0\uC11C \uB2E4\uC2DC \uACC4\uC0B0\uB3FC\uC694.</div>
     </div>
+    ${payMethodHtml}
     <div class="card"><h2>\uCDE8\uC18C\xB7\uD658\uBD88 \uBC0F \uD53D\uC5C5 \uC548\uB0B4</h2>
       <ul class="policy">
         <li>\uC8FC\uBB38 \uD6C4 <b>${minutes}\uBD84 \uC548\uC5D0 \uACB0\uC81C</b>\uD558\uC9C0 \uC54A\uC73C\uBA74 \uC608\uC57D\uC774 \uB9CC\uB8CC\uB418\uACE0 \uD655\uBCF4\uB41C \uC218\uB7C9\uC774 \uD574\uC81C\uB3FC\uC694.</li>
@@ -2513,8 +2599,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       try {
         const { order } = await api("POST", "/api/orders", { product_id: p.product_id, quantity: qty, pickup_at: $("p-time").value, agree_policy: true }, { "Idempotency-Key": idemKey });
         btn.textContent = "\uACB0\uC81C\uCC3D\uC73C\uB85C \uC774\uB3D9 \uC911\u2026";
-        const pay = await api("POST", `/api/orders/${order.order_id}/payments`);
-        location.href = pay.checkout_url;
+        await startPayment(order.order_id);
       } catch (e) {
         err.innerHTML = `<div class="notice error" style="margin-bottom:12px">${esc(e.message)}</div>`;
         btn.disabled = false;
@@ -2522,6 +2607,46 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       }
     };
   });
+  const TOSS_PENDING = "chiikawa.toss.orderId";
+  const payMethodHtml = `<div class="card"><h2>\uACB0\uC81C \uC218\uB2E8</h2>
+      <label class="check"><input type="radio" name="pay-provider" value="TOSS" checked> <span><b>\uD1A0\uC2A4\uD398\uC774\uBA3C\uCE20</b> <span class="muted small">\uD14C\uC2A4\uD2B8 \uACB0\uC81C \u00B7 \uC2E4\uC81C\uB85C \uCCAD\uAD6C\uB418\uC9C0 \uC54A\uC544\uC694</span></span></label>
+      <label class="check" style="margin-top:10px"><input type="radio" name="pay-provider" value="MOCK"> <span><b>\uBAA8\uC758 \uACB0\uC81C</b> <span class="muted small">\uCE74\uB4DC \uAC70\uC808\u00B7\uAE08\uC561 \uBCC0\uC870 \uB4F1 \uC2DC\uB098\uB9AC\uC624 \uC2E4\uC2B5\uC6A9</span></span></label>
+    </div>`;
+  async function startPayment(orderId) {
+    const provider = document.querySelector("[name=pay-provider]:checked")?.value || "TOSS";
+    if (provider === "MOCK") {
+      const pay2 = await api("POST", `/api/orders/${orderId}/payments`, { provider });
+      location.href = pay2.checkout_url;
+      return;
+    }
+    // \uACB0\uC81C \uAC74\uC744 \uB9CC\uB4E4\uAE30 \uC804\uC5D0 \uD0A4\uC640 SDK\uBD80\uD130 \uC900\uBE44\uD574, \uC900\uBE44 \uC2E4\uD328\uAC00 \uACB0\uC81C \uC2E4\uD328 \uC774\uB825\uC73C\uB85C \uB0A8\uC9C0 \uC54A\uAC8C \uD55C\uB2E4.
+    const { clientKey } = await tossApi();
+    if (!window.TossPayments) await loadScript("https://js.tosspayments.com/v2/standard");
+    const payment = window.TossPayments(clientKey).payment({ customerKey: window.TossPayments.ANONYMOUS });
+    const pay = await api("POST", `/api/orders/${orderId}/payments`, { provider });
+    sessionStorage.setItem(TOSS_PENDING, pay.pg_order_id);
+    try {
+      await payment.requestPayment({
+        method: "CARD",
+        amount: { currency: "KRW", value: pay.amount },
+        orderId: pay.pg_order_id,
+        orderName: pay.order_name.slice(0, 100),
+        successUrl: `${location.origin}/payments/success`,
+        failUrl: `${location.origin}/payments/fail`,
+        card: { useEscrow: false, flowMode: "DEFAULT", useCardPoint: false, useAppCardOnly: false }
+      });
+    } catch (e) {
+      const canceled = ["USER_CANCEL", "PAY_PROCESS_CANCELED"].includes(e.code);
+      sessionStorage.removeItem(TOSS_PENDING);
+      await api("POST", "/api/payments/toss/abort", {
+        orderId: pay.pg_order_id,
+        code: canceled ? "PAY_PROCESS_CANCELED" : "TOSS_WINDOW_ERROR",
+        message: canceled ? "\uC0AC\uC6A9\uC790\uAC00 \uACB0\uC81C\uB97C \uCDE8\uC18C\uD588\uC2B5\uB2C8\uB2E4." : e.message
+      });
+      toast(canceled ? "\uACB0\uC81C\uB97C \uCDE8\uC18C\uD588\uC5B4\uC694. \uB9CC\uB8CC \uC804\uAE4C\uC9C0 \uB2E4\uC2DC \uACB0\uC81C\uD560 \uC218 \uC788\uC5B4\uC694." : e.message, canceled ? "" : "error");
+      navigate(`/orders/${orderId}`);
+    }
+  }
   function buildSlots(s) {
     const out = [];
     const now = /* @__PURE__ */ new Date();
@@ -2552,9 +2677,11 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     <p class="muted small">\uBE0C\uB77C\uC6B0\uC800 \uACB0\uACFC\uB9CC\uC73C\uB85C \uC644\uB8CC \uCC98\uB9AC\uD558\uC9C0 \uC54A\uACE0, \uACB0\uC81C\uC0AC\uC5D0 \uC2B9\uC778 \uB0B4\uC5ED\uC744 \uC9C1\uC811 \uC870\uD68C\uD574 \uAE08\uC561\uC744 \uB300\uC870\uD574\uC694.</p></div></div>`;
     let res;
     try {
-      res = await api("POST", "/api/payments/confirm", { paymentKey: q.paymentKey, orderId: q.orderId, amount: Number(q.amount) });
+      const mock = String(q.paymentKey).startsWith("tpk_");
+      res = await api("POST", mock ? "/api/payments/confirm" : "/api/payments/toss/confirm", { paymentKey: q.paymentKey, orderId: q.orderId, amount: Number(q.amount) });
+      if (!mock) sessionStorage.removeItem(TOSS_PENDING);
     } catch (e) {
-      $app.innerHTML = resultCard("\u{1F625}", "\uACB0\uC81C \uD655\uC778 \uC2E4\uD328", esc(e.message), `<a class="btn" href="/orders">\uB0B4 \uC8FC\uBB38</a>`);
+      $app.innerHTML = resultCard("\u{1F625}", "\uACB0\uC81C \uD655\uC778 \uC2E4\uD328", esc(e.message), `<a class="btn primary" href="${esc(location.pathname + location.search)}">\uB2E4\uC2DC \uD655\uC778</a><a class="btn" href="/orders">\uB0B4 \uC8FC\uBB38</a>`);
       return;
     }
     const o = res.order;
@@ -2587,6 +2714,15 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       try {
         res = await api("POST", "/api/payments/confirm", { paymentKey: q.paymentKey });
         o = res.order;
+      } catch (_) {
+      }
+    }
+    const tossOrderId = sessionStorage.getItem(TOSS_PENDING);
+    if (!q.paymentKey && tossOrderId) {
+      try {
+        res = await api("POST", "/api/payments/toss/abort", { orderId: tossOrderId, code: q.code, message: q.message });
+        o = res.order;
+        sessionStorage.removeItem(TOSS_PENDING);
       } catch (_) {
       }
     }
@@ -2675,6 +2811,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       ${refunds.length ? `<div class="divider"></div>` + refunds.map((r) => `<div class="row between small"><span>\uD658\uBD88 ${fmtDT(r.processed_at || r.created_at)}</span><span>${badge(r.refund_status, { SUCCEEDED: "\uD658\uBD88 \uC644\uB8CC", FAILED: "\uD658\uBD88 \uC2E4\uD328", PENDING: "\uCC98\uB9AC \uC911" }[r.refund_status])} ${won(r.amount)}</span></div>`).join("") : ""}
     </div>
     <div class="card"><h2>\uC9C4\uD589 \uC774\uB825</h2><ul class="timeline">${o.history.map((h) => `<li><b>${esc(h.to_label)}</b>${h.note ? ` <span class="small muted">\xB7 ${esc(h.note)}</span>` : ""}<div class="t">${fmtDT(h.created_at)}</div></li>`).join("")}</ul></div>
+    ${o.can_pay ? payMethodHtml : ""}
     <div class="grid" style="gap:8px">
       ${o.can_pay ? `<button class="btn primary block" id="btn-repay">${won(o.total_amount)} \uACB0\uC81C\uD558\uAE30</button>` : ""}
       ${o.can_cancel ? `<button class="btn danger block" id="btn-cancel">${o.order_status === "PAID" ? "\uCDE8\uC18C \uC694\uCCAD (\uC804\uC561 \uD658\uBD88)" : "\uC8FC\uBB38 \uCDE8\uC18C"}</button>` : ""}
@@ -2701,8 +2838,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       rp.disabled = true;
       rp.textContent = "\uACB0\uC81C\uCC3D\uC73C\uB85C \uC774\uB3D9 \uC911\u2026";
       try {
-        const pay = await api("POST", `/api/orders/${o.order_id}/payments`);
-        location.href = pay.checkout_url;
+        await startPayment(o.order_id);
       } catch (e) {
         toast(e.message, "error");
         rp.disabled = false;
@@ -3024,7 +3160,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     ${o.payments.map((p) => `<div class="small" style="padding:6px 0;border-bottom:1px solid var(--line)"><div class="row between">${badge(p.payment_status, p.status_label)}<span>${won(p.amount)}</span></div>
       <div class="mono muted">${esc(p.pg_order_id)} \xB7 ${esc(p.pg_transaction_id || "-")}</div>${p.failure_message ? `<div class="muted">${esc(p.failure_code)}: ${esc(p.failure_message)}</div>` : ""}
       ${(p.refunds || []).map((r) => `<div>\u21B3 \uD658\uBD88 ${badge(r.refund_status, r.refund_status)} ${won(r.amount)} ${esc(r.reason || "")} ${r.failure_message ? `<span class="muted">(${esc(r.failure_message)})</span>` : ""}</div>`).join("")}
-      ${p.pg_transaction_id ? `<button class="btn sm" style="margin-top:6px" data-resend="${esc(p.pg_transaction_id)}">\u{1F501} \uC6F9\uD6C5 \uC911\uBCF5 \uC7AC\uC804\uC1A1 (\uBA71\uB4F1\uC131 \uD14C\uC2A4\uD2B8)</button>` : ""}</div>`).join("") || `<div class="small muted">\uACB0\uC81C \uC2DC\uB3C4 \uC5C6\uC74C</div>`}
+      ${p.pg_transaction_id?.startsWith("tpk_") ? `<button class="btn sm" style="margin-top:6px" data-resend="${esc(p.pg_transaction_id)}">\u{1F501} \uC6F9\uD6C5 \uC911\uBCF5 \uC7AC\uC804\uC1A1 (\uBA71\uB4F1\uC131 \uD14C\uC2A4\uD2B8)</button>` : ""}</div>`).join("") || `<div class="small muted">\uACB0\uC81C \uC2DC\uB3C4 \uC5C6\uC74C</div>`}
     <div class="divider"></div><b class="small">\uC0C1\uD0DC \uC774\uB825</b><ul class="timeline" style="margin-top:8px">${o.history.map((h) => `<li><b>${esc(h.to_label)}</b> <span class="small muted">${esc(h.actor)}${h.note ? " \xB7 " + esc(h.note) : ""}</span><div class="t">${fmtDT(h.created_at)}</div></li>`).join("")}</ul>
     ${o.order_status === "PAYMENT_PENDING" ? `<div class="dev-box"><h3>\uD14C\uC2A4\uD2B8 \uB3C4\uAD6C</h3><button class="btn sm" data-expire>\u231B \uC9C0\uAE08 \uB9CC\uB8CC\uC2DC\uD0A4\uAE30 (\uC784\uC2DC \uC7AC\uACE0 \uD574\uC81C \uD655\uC778)</button></div>` : ""}`;
   }
