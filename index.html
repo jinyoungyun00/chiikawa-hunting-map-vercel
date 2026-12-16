@@ -89,6 +89,18 @@ textarea.input { min-height: 72px; resize: vertical; }
 .form-error { color: var(--red); font-size: 13px; margin: -4px 0 10px; min-height: 0; }
 .check { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; cursor: pointer; }
 .check input { width: 20px; height: 20px; margin-top: 1px; accent-color: var(--pink-d); flex: none; }
+.pay-group { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
+.pay-group legend { padding: 0; margin-bottom: 8px; font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.pay-opts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; }
+.pay-opt { position: relative; display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 6px; border: 1.5px solid var(--line); border-radius: 12px; background: #fff; font-size: 14px; font-weight: 600; text-align: center; cursor: pointer; }
+.pay-opt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pay-company { display: none; margin: 0 0 16px; }
+.card:has([name=pay-method][value=CARD]:checked) .pay-company { display: block; }
+.pay-popup-hint { display: none; margin-top: 6px; color: var(--amber); }
+.pay-company:has(option[value=BC]:checked, option[value=KBANK]:checked) .pay-popup-hint { display: block; }
+.pay-opt:hover { background: #FAF6F8; }
+.pay-opt:has(input:checked) { border-color: var(--pink-d); background: var(--pink-l); color: #B83A58; }
+.pay-opt:has(input:focus-visible) { outline: 3px solid var(--pink); outline-offset: 2px; }
 .form-grid { display: grid; grid-template-columns: 1fr; gap: 0 12px; }
 @media (min-width: 640px) { .form-grid { grid-template-columns: 1fr 1fr; } .form-grid .full { grid-column: 1 / -1; } }
 
@@ -2593,6 +2605,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
         $("agree").focus();
         return;
       }
+      if (needsCardCompany()) return toast("\uCE74\uB4DC\uC0AC\uB97C \uC120\uD0DD\uD574 \uC8FC\uC138\uC694.", "error");
       const btn = $("btn-pay");
       btn.disabled = true;
       btn.textContent = "\uC8FC\uBB38 \uC0DD\uC131 \uC911\u2026";
@@ -2608,12 +2621,44 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     };
   });
   const TOSS_PENDING = "chiikawa.toss.orderId";
+  // \uD1A0\uC2A4 \uACB0\uC81C\uCC3D\uC5D0 \uB118\uAE38 \uACB0\uC81C \uC218\uB2E8. \uAC04\uD3B8\uACB0\uC81C\uB294 easyPay \uB85C \uD574\uB2F9 \uACB0\uC81C\uC0AC \uCC3D\uC744 \uBC14\uB85C \uC5F0\uB2E4.
+  const TOSS_METHODS = {
+    TOSSPAY: { label: "\uD1A0\uC2A4\uD398\uC774", easyPay: "TOSSPAY" },
+    NAVERPAY: { label: "\uB124\uC774\uBC84\uD398\uC774", easyPay: "NAVERPAY" },
+    KAKAOPAY: { label: "\uCE74\uCE74\uC624\uD398\uC774", easyPay: "KAKAOPAY" },
+    CARD: { label: "\uC2E0\uC6A9\u00B7\uCCB4\uD06C\uCE74\uB4DC" },
+    TRANSFER: { label: "\uACC4\uC88C\uC774\uCCB4" }
+  };
+  // \uD1B5\uD569 \uACB0\uC81C\uCC3D\uC5D0\uB294 \uAC04\uD3B8\uACB0\uC81C\uAC00 \uD568\uAED8 \uB098\uC624\uBBC0\uB85C, \uCE74\uB4DC\uC0AC\uB97C \uBA3C\uC800 \uACE8\uB77C \uCE74\uB4DC\uC0AC \uCC3D\uC744 \uBC14\uB85C \uC5F0\uB2E4.
+  const CARD_COMPANIES = {
+    SHINHAN: "\uC2E0\uD55C\uCE74\uB4DC", KOOKMIN: "KB\uAD6D\uBBFC\uCE74\uB4DC", HYUNDAI: "\uD604\uB300\uCE74\uB4DC", SAMSUNG: "\uC0BC\uC131\uCE74\uB4DC", LOTTE: "\uB86F\uB370\uCE74\uB4DC", HANA: "\uD558\uB098\uCE74\uB4DC",
+    WOORI: "\uC6B0\uB9AC\uCE74\uB4DC", BC: "BC\uCE74\uB4DC", NONGHYEOP: "NH\uB18D\uD611\uCE74\uB4DC", KAKAOBANK: "\uCE74\uCE74\uC624\uBC45\uD06C", TOSSBANK: "\uD1A0\uC2A4\uBC45\uD06C", KBANK: "\uCF00\uC774\uBC45\uD06C"
+  };
+  const payOpts = (keys) => `<div class="pay-opts">${keys.map((k) => `<label class="pay-opt"><input type="radio" name="pay-method" value="${k}" ${k === "TOSSPAY" ? "checked" : ""}><span>${TOSS_METHODS[k].label}</span></label>`).join("")}</div>`;
   const payMethodHtml = `<div class="card"><h2>\uACB0\uC81C \uC218\uB2E8</h2>
-      <label class="check"><input type="radio" name="pay-provider" value="TOSS" checked> <span><b>\uD1A0\uC2A4\uD398\uC774\uBA3C\uCE20</b> <span class="muted small">\uD14C\uC2A4\uD2B8 \uACB0\uC81C \u00B7 \uC2E4\uC81C\uB85C \uCCAD\uAD6C\uB418\uC9C0 \uC54A\uC544\uC694</span></span></label>
-      <label class="check" style="margin-top:10px"><input type="radio" name="pay-provider" value="MOCK"> <span><b>\uBAA8\uC758 \uACB0\uC81C</b> <span class="muted small">\uCE74\uB4DC \uAC70\uC808\u00B7\uAE08\uC561 \uBCC0\uC870 \uB4F1 \uC2DC\uB098\uB9AC\uC624 \uC2E4\uC2B5\uC6A9</span></span></label>
+      <fieldset class="pay-group"><legend>\uAC04\uD3B8\uACB0\uC81C</legend>${payOpts(["TOSSPAY", "NAVERPAY", "KAKAOPAY"])}</fieldset>
+      <fieldset class="pay-group"><legend>\uCE74\uB4DC \u00B7 \uACC4\uC88C\uC774\uCCB4</legend>${payOpts(["CARD", "TRANSFER"])}</fieldset>
+      <label class="field pay-company"><span>\uCE74\uB4DC\uC0AC</span><select class="input" id="pay-company"><option value="">\uCE74\uB4DC\uC0AC\uB97C \uC120\uD0DD\uD574 \uC8FC\uC138\uC694</option>${Object.entries(CARD_COMPANIES).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select><small class="pay-popup-hint">\uC774 \uCE74\uB4DC\uC0AC\uB294 \uACB0\uC81C\uCC3D\uC774 \uD31D\uC5C5\uC73C\uB85C \uC5F4\uB824\uC694. \uBE0C\uB77C\uC6B0\uC800\uC5D0\uC11C \uD31D\uC5C5\uC744 \uD5C8\uC6A9\uD574 \uC8FC\uC138\uC694.</small></label>
+      <p class="muted small" style="margin-bottom:14px">\uD1A0\uC2A4\uD398\uC774\uBA3C\uCE20 \uD14C\uC2A4\uD2B8 \uACB0\uC81C \u00B7 \uC2E4\uC81C\uB85C \uCCAD\uAD6C\uB418\uC9C0 \uC54A\uC544\uC694</p>
+      <label class="check"><input type="radio" name="pay-method" value="MOCK"> <span><b>\uBAA8\uC758 \uACB0\uC81C</b> <span class="muted small">\uCE74\uB4DC \uAC70\uC808\u00B7\uAE08\uC561 \uBCC0\uC870 \uB4F1 \uC2DC\uB098\uB9AC\uC624 \uC2E4\uC2B5\uC6A9</span></span></label>
     </div>`;
+  const payMethod = () => document.querySelector("[name=pay-method]:checked")?.value || "TOSSPAY";
+  function needsCardCompany() {
+    const el = document.getElementById("pay-company");
+    if (payMethod() !== "CARD" || el.value) return false;
+    el.focus();
+    return true;
+  }
+  function tossMethodParams(key) {
+    if (key === "TRANSFER") return { method: "TRANSFER", transfer: { useEscrow: false } };
+    const card = { useEscrow: false, useCardPoint: false, useAppCardOnly: false, flowMode: "DIRECT" };
+    if (key !== "CARD") return { method: "CARD", card: { ...card, easyPay: TOSS_METHODS[key].easyPay } };
+    const cardCompany = document.getElementById("pay-company").value;
+    return { method: "CARD", card: { ...card, cardCompany } };
+  }
   async function startPayment(orderId) {
-    const provider = document.querySelector("[name=pay-provider]:checked")?.value || "TOSS";
+    const method = payMethod();
+    const provider = method === "MOCK" ? "MOCK" : "TOSS";
     if (provider === "MOCK") {
       const pay2 = await api("POST", `/api/orders/${orderId}/payments`, { provider });
       location.href = pay2.checkout_url;
@@ -2627,13 +2672,12 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     sessionStorage.setItem(TOSS_PENDING, pay.pg_order_id);
     try {
       await payment.requestPayment({
-        method: "CARD",
+        ...tossMethodParams(method),
         amount: { currency: "KRW", value: pay.amount },
         orderId: pay.pg_order_id,
         orderName: pay.order_name.slice(0, 100),
         successUrl: `${location.origin}/payments/success`,
-        failUrl: `${location.origin}/payments/fail`,
-        card: { useEscrow: false, flowMode: "DEFAULT", useCardPoint: false, useAppCardOnly: false }
+        failUrl: `${location.origin}/payments/fail`
       });
     } catch (e) {
       const canceled = ["USER_CANCEL", "PAY_PROCESS_CANCELED"].includes(e.code);
@@ -2806,7 +2850,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
       </dl>
     </div>
     <div class="card"><h2>\uACB0\uC81C \uB0B4\uC5ED</h2>
-      ${o.payments.length ? o.payments.map((p) => `<div class="row between" style="padding:6px 0"><span class="small">${fmtDT(p.created_at)} \xB7 ${esc(p.method || "\uCE74\uB4DC")}</span><span>${badge(p.payment_status, p.status_label)} <b>${won(p.amount)}</b></span></div>
+      ${o.payments.length ? o.payments.map((p) => `<div class="row between" style="padding:6px 0"><span class="small">${fmtDT(p.created_at)} \xB7 ${esc(p.method || "\uACB0\uC81C \uC2DC\uB3C4")}</span><span>${badge(p.payment_status, p.status_label)} <b>${won(p.amount)}</b></span></div>
         ${p.failure_message ? `<div class="small muted" style="margin:-2px 0 6px">${esc(p.failure_message)}</div>` : ""}`).join("") : `<div class="muted small">\uACB0\uC81C \uC2DC\uB3C4 \uB0B4\uC5ED\uC774 \uC5C6\uC5B4\uC694.</div>`}
       ${refunds.length ? `<div class="divider"></div>` + refunds.map((r) => `<div class="row between small"><span>\uD658\uBD88 ${fmtDT(r.processed_at || r.created_at)}</span><span>${badge(r.refund_status, { SUCCEEDED: "\uD658\uBD88 \uC644\uB8CC", FAILED: "\uD658\uBD88 \uC2E4\uD328", PENDING: "\uCC98\uB9AC \uC911" }[r.refund_status])} ${won(r.amount)}</span></div>`).join("") : ""}
     </div>
@@ -2835,6 +2879,7 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     }
     const rp = document.getElementById("btn-repay");
     if (rp) rp.onclick = async () => {
+      if (needsCardCompany()) return toast("\uCE74\uB4DC\uC0AC\uB97C \uC120\uD0DD\uD574 \uC8FC\uC138\uC694.", "error");
       rp.disabled = true;
       rp.textContent = "\uACB0\uC81C\uCC3D\uC73C\uB85C \uC774\uB3D9 \uC911\u2026";
       try {
