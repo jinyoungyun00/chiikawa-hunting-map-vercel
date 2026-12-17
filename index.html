@@ -2359,7 +2359,145 @@ CREATE TABLE IF NOT EXISTS pg_webhook_outbox(
     popupAnchor: [0, -30],
     html: `<div class="mk ${s.is_operating ? "" : "off"}" style="background:${CAT_COLOR[s.category] || "#FF8FAB"}"><span>${CAT_ICON[s.category] || "\u{1F4CD}"}</span></div>`
   });
+  // 전국 치이카와 매장 지도 (정적 데이터: data/real-stores.json). 주문·결제 기능은 없음.
+  var REAL_TYPE = { official: "공식 스토어", popup: "팝업스토어", retailer: "취급점" };
+  var REAL_TYPE_ICON = { official: "\u2B50", popup: "\u{1F3AA}", retailer: "\u{1F9F8}" };
+  var REAL_TYPE_COLOR = { official: "#F6B93B", popup: "#FF8FAB", retailer: "#7EC8E3" };
+  var REAL_STATUS = { open: "영업 중", upcoming: "오픈 예정", ended: "종료", unverified: "확인 필요" };
+  var REAL_STATUS_CLASS = { open: "green", upcoming: "blue", ended: "", unverified: "amber" };
+  var realStoresCache = null;
+  async function loadRealStores() {
+    if (!realStoresCache) {
+      const res = await fetch("/data/real-stores.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("매장 자료를 불러오지 못했어요.");
+      realStoresCache = await res.json();
+    }
+    return realStoresCache;
+  }
+  var realPinIcon = (s) => L.divIcon({
+    className: "",
+    iconSize: [34, 34],
+    iconAnchor: [17, 34],
+    popupAnchor: [0, -30],
+    html: `<div class="mk ${s.status === "ended" ? "off" : ""}" style="background:${REAL_TYPE_COLOR[s.type] || "#B8A9D9"}"><span>${REAL_TYPE_ICON[s.type] || "\u{1F4CD}"}</span></div>`
+  });
+  function realPopup(s) {
+    const links = (s.sources || []).filter((x) => /^https?:\/\//.test(x.url)).slice(0, 3)
+      .map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.title)}</a>`).join("<br>");
+    return `<div class="popup-nm">${esc(s.name)}</div>
+      <div class="small muted">${esc(REAL_TYPE[s.type] || "매장")} · ${esc(REAL_STATUS[s.status] || "")}${s.geoPrecision === "approx" ? " · 위치는 대략" : ""}</div>
+      <div class="small" style="margin-top:6px">${esc(s.hours || "영업 시간 정보 없음")}</div>
+      <div class="small">${esc(s.address)}</div>
+      ${s.note ? `<div class="small muted" style="margin-top:6px">${esc(s.note)}</div>` : ""}
+      <div class="small" style="margin-top:6px;color:#B7791F">공개 자료로 조사한 정보라 방문 전 매장에 영업과 재고를 확인하세요.</div>
+      ${links ? `<div class="small" style="margin-top:6px">${links}</div>` : ""}`;
+  }
   on("/", async () => {
+    $app.innerHTML = `
+  <div class="home">
+    <section class="map-wrap"><div id="map" aria-label="전국 치이카와 매장 지도"></div>
+      <div class="map-tools"><button class="btn" id="btn-loc">📍 내 위치</button></div></section>
+    <section class="store-panel">
+      <form class="search" id="f-search" role="search">
+        <input class="input" name="q" placeholder="매장명·지역 검색 (예: 성수, 대구)" aria-label="매장 검색">
+        <button class="btn primary">검색</button>
+      </form>
+      <div class="chips" id="type-chips"></div>
+      <div class="chips" id="status-chips"></div>
+      <div class="notice info small" style="margin-top:8px">공개 자료로 조사한 전국 치이카와 매장 정보입니다. 매장 상황은 수시로 바뀌니 방문 전 확인하세요.</div>
+      <p class="small muted" style="margin:8px 0 0">주문·픽업 예약 체험은 <a href="/demo-shop">샘플 상점</a>에서 할 수 있어요.</p>
+      <ul class="store-list" id="store-list"><li class="loading">매장을 불러오는 중…</li></ul>
+    </section>
+  </div>`;
+    const list = document.getElementById("store-list");
+    const map = makeMap(document.getElementById("map"), [36.4, 127.9], 7);
+    const layer = map ? L.layerGroup().addTo(map) : null;
+    const markers = {};
+    let type = "", status = "";
+    let stores;
+    try {
+      stores = (await loadRealStores()).stores;
+    } catch (e) {
+      list.innerHTML = `<li class="empty">\u{1F625} ${esc(e.message)}</li>`;
+      return;
+    }
+    const typeOpts = { "": "전체", official: "공식", popup: "팝업", retailer: "취급점" };
+    const statusOpts = { "": "전체 상태", open: "영업 중", upcoming: "오픈 예정", ended: "종료", unverified: "확인 필요" };
+    const drawChips = () => {
+      const chip = (obj, cur, attr) => Object.entries(obj).map(([k, v]) => `<button type="button" class="chip ${k === cur ? "on" : ""}" ${attr}="${k}">${esc(v)}</button>`).join("");
+      document.getElementById("type-chips").innerHTML = chip(typeOpts, type, "data-type");
+      document.getElementById("status-chips").innerHTML = chip(statusOpts, status, "data-status");
+    };
+    drawChips();
+    document.querySelector(".store-panel").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-type]");
+      const s = e.target.closest("[data-status]");
+      if (!t && !s) return;
+      if (t) type = t.dataset.type;
+      if (s) status = s.dataset.status;
+      drawChips();
+      load();
+    });
+    const matches = (s, q) => {
+      if (type && s.type !== type) return false;
+      if (status && s.status !== status) return false;
+      if (!q) return true;
+      return [s.name, s.address, s.region, s.place].some((x) => (x || "").toLowerCase().includes(q));
+    };
+    function load() {
+      const q = document.querySelector("#f-search [name=q]").value.trim().toLowerCase();
+      const shown = stores.filter((s) => matches(s, q));
+      if (layer) layer.clearLayers();
+      for (const k of Object.keys(markers)) delete markers[k];
+      if (!shown.length) {
+        list.innerHTML = `<li class="empty">조건에 맞는 매장이 없어요.</li>`;
+        return;
+      }
+      list.innerHTML = shown.map((s) => `
+      <li><div class="store-item ${s.status === "ended" ? "ended" : ""}" data-id="${esc(s.id)}">
+        <div class="pin" style="background:${REAL_TYPE_COLOR[s.type] || "#B8A9D9"}33">${REAL_TYPE_ICON[s.type] || "\u{1F4CD}"}</div>
+        <div style="min-width:0">
+          <div class="nm">${esc(s.name)}</div>
+          <div class="ad">${esc(REAL_TYPE[s.type] || "매장")} · ${esc(s.address)}</div>
+          <div class="row" style="gap:6px"><span class="badge ${REAL_STATUS_CLASS[s.status] || ""}">${esc(REAL_STATUS[s.status] || "")}</span></div>
+        </div></div></li>`).join("");
+      if (map) {
+        const bounds = [];
+        shown.forEach((s) => {
+          const m = L.marker([s.lat, s.lng], { icon: realPinIcon(s), title: s.name, keyboard: true }).addTo(layer);
+          m.bindPopup(realPopup(s));
+          markers[s.id] = m;
+          bounds.push([s.lat, s.lng]);
+        });
+        if (bounds.length) map.fitBounds(bounds, { padding: [40, 40], maxZoom: 13 });
+      }
+    }
+    list.addEventListener("click", (e) => {
+      const it = e.target.closest("[data-id]");
+      const m = it && markers[it.dataset.id];
+      if (!m) return;
+      map.setView(m.getLatLng(), Math.max(map.getZoom(), 14));
+      m.openPopup();
+    });
+    document.getElementById("f-search").onsubmit = (e) => {
+      e.preventDefault();
+      load();
+    };
+    document.getElementById("btn-loc").onclick = () => {
+      if (!navigator.geolocation) return toast("이 브라우저는 위치 기능을 지원하지 않아요.");
+      navigator.geolocation.getCurrentPosition(
+        (p) => {
+          if (!map) return;
+          map.setView([p.coords.latitude, p.coords.longitude], 12);
+          L.circleMarker([p.coords.latitude, p.coords.longitude], { radius: 8, color: "#2F6FD6" }).addTo(map);
+        },
+        () => toast("위치를 가져오지 못했어요. 권한을 확인해 주세요.", "error"),
+        { enableHighAccuracy: false, timeout: 8000 }
+      );
+    };
+    load();
+  });
+  on("/demo-shop", async () => {
     $app.innerHTML = `
   <div class="home">
     <section class="map-wrap"><div id="map" aria-label="\uB9E4\uC7A5 \uC9C0\uB3C4"></div>

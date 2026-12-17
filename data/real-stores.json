@@ -1,0 +1,5376 @@
+{
+  "updatedAt": "2026-12-17",
+  "stores": [
+    {
+      "id": "nagano-market-seoul-seongsu",
+      "name": "나가노마켓 SEOUL (성수)",
+      "type": "official",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 성동구 연무장길 97",
+      "place": "1층",
+      "lat": 37.5441762,
+      "lng": 127.0506192,
+      "geoPrecision": "approx",
+      "hours": "11:00~20:00",
+      "phone": "02-3409-1201",
+      "startDate": null,
+      "endDate": null,
+      "reservation": "매장 상황에 따라 사전 또는 현장 예약제",
+      "note": "나가노 작가의 공식 굿즈 매장으로 치이카와 상품도 취급합니다(2026-12-11 안내).",
+      "sources": [
+        {
+          "title": "서울관광재단 - 나가노마켓 SEOUL",
+          "url": "https://korean.visitseoul.net/area/NaganoMarketSEOUL/KOPk1tc0u"
+        },
+        {
+          "title": "팝가 매거진 '치이카와샵 용산점 예약 실패했다면? 대신 가볼 서울 굿즈샵 6곳' (2026-12-11)",
+          "url": "https://popga.co.kr/content/magazine/705"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chiikawa-shop-yongsan",
+      "name": "치이카와샵 용산점",
+      "type": "official",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 용산구 한강대로23길 55",
+      "place": "아이파크몰 용산점 리빙파크 3층 도파민 스테이션",
+      "lat": 37.5292503,
+      "lng": 126.9641779,
+      "geoPrecision": "building",
+      "hours": "10:30~22:00",
+      "phone": "02-2012-2289",
+      "startDate": "2026-02-27",
+      "endDate": null,
+      "reservation": "2026-12-18~25에는 네이버 예약 고객만 입장, 이후 현장 웨이팅으로 전환 예정",
+      "note": "대원미디어가 운영하는 한국 첫 치이카와 공식 상설 매장입니다. 12월 18~25일에는 네이버 예약 고객만 입장하고 이후 현장 웨이팅으로 바뀔 예정이니 방문 전 공지를 확인해 주세요.",
+      "sources": [
+        {
+          "title": "타쿠로드 - 치이카와샵 용산점",
+          "url": "https://www.takuroad.kr/shop/chiikawasyap-yongsan-aipakeumoljeom"
+        },
+        {
+          "title": "팝가 - 용산점 오픈 안내",
+          "url": "https://popga.co.kr/content/magazine/113"
+        },
+        {
+          "title": "팝가 - 치이카와샵 용산점(11/5~8 예약 입장)",
+          "url": "https://popga.co.kr/popup/16428"
+        },
+        {
+          "title": "팝가 - 치이카와샵 용산점 오픈 이벤트(2/27)",
+          "url": "https://popga.co.kr/popup/5599"
+        },
+        {
+          "title": "소비가이드 - 치이카와 굿즈 공식 매장",
+          "url": "https://sobiguide.com/chiikawa-goods-movie/"
+        },
+        {
+          "title": "치이카와샵 공식 인스타그램",
+          "url": "https://www.instagram.com/chiikawashop_kr/"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "lg-twins-chiikawa-jamsil",
+      "name": "LG트윈스 X 먼작귀 팝업",
+      "type": "popup",
+      "status": "ended",
+      "region": "서울",
+      "address": "서울 송파구 올림픽로 19-2",
+      "place": "잠실야구장 외야 캐치볼장",
+      "lat": 37.5121831,
+      "lng": 127.0726803,
+      "geoPrecision": "approx",
+      "hours": "월 14:00~19:00, 금 15:30~21:30, 토~일 11:00~19:00",
+      "phone": null,
+      "startDate": "2026-05-22",
+      "endDate": "2026-05-25",
+      "reservation": "오픈 1시간 전부터 현장 웨이팅 등록",
+      "note": "LG트윈스 협업 팝업으로 2026-05-25에 종료되었습니다. 지도 위치는 잠실야구장 전체 기준입니다.",
+      "sources": [
+        {
+          "title": "팝플라이 - LG트윈스 X 먼작귀",
+          "url": "https://popply.co.kr/popup/5002"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "delight-chiikawa-olive-young-hongdae",
+      "name": "딜라이트 프로젝트 먼작귀 in 올리브영 홍대 타운",
+      "type": "popup",
+      "status": "ended",
+      "region": "서울",
+      "address": "서울 마포구 홍익로6길 57",
+      "place": "올리브영 홍대 타운",
+      "lat": 37.5566011,
+      "lng": 126.9243786,
+      "geoPrecision": "building",
+      "hours": "월~목·일 10:00~22:30, 금·토 10:00~23:00",
+      "phone": null,
+      "startDate": "2026-03-01",
+      "endDate": "2026-03-31",
+      "reservation": null,
+      "note": "올리브영 협업 먼작귀 에디션 포토부스·핀볼 이벤트가 열렸고 2026-03-31에 종료되었습니다.",
+      "sources": [
+        {
+          "title": "팝플라이 - 딜라이트 프로젝트 먼작귀",
+          "url": "https://popply.co.kr/popup/4521"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "magical-chiikawa-yongsan",
+      "name": "매지컬 치이카와 팝업",
+      "type": "popup",
+      "status": "ended",
+      "region": "서울",
+      "address": "서울 용산구 한강대로23길 55",
+      "place": "아이파크몰 용산점 리빙파크 3층 도파민스테이션 더 팝업",
+      "lat": 37.5292503,
+      "lng": 126.9641779,
+      "geoPrecision": "building",
+      "hours": "매일 10:30~22:00 (입장 마감 21:00)",
+      "phone": null,
+      "startDate": "2026-06-12",
+      "endDate": "2026-06-25",
+      "reservation": "사전 예약 + 현장 선착순 병행",
+      "note": "마법소녀 콘셉트의 치이카와 팝업(대원미디어)으로 2026-06-25에 종료되었습니다.",
+      "sources": [
+        {
+          "title": "팝가 - 매지컬 치이카와 팝업",
+          "url": "https://popga.co.kr/popup/7303"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yondo-munguu-ak-popup",
+      "name": "연도문구 홍대 AK 팝업 (우주정거장점)",
+      "type": "popup",
+      "status": "ended",
+      "region": "서울",
+      "address": "서울 마포구 양화로 188",
+      "place": "AK플라자 홍대 3층",
+      "lat": 37.55792,
+      "lng": 126.926135,
+      "geoPrecision": "building",
+      "hours": "10:30~22:00",
+      "phone": null,
+      "startDate": "2026-09-11",
+      "endDate": "2026-12-06",
+      "reservation": null,
+      "note": "AK플라자 홍대 3층 팝업은 2026-12-06에 종료되었고 연장 안내는 확인되지 않았습니다. 오프라인 매장은 이사로 휴무 중이라는 안내가 있습니다.",
+      "sources": [
+        {
+          "title": "제이 블로그 '홍대 AK플라자 연도문구 우주정거장점' (2026-10-27)",
+          "url": "https://m.blog.naver.com/jay_adventures/224454930932"
+        },
+        {
+          "title": "연도문구 X '치이카와 레트로 띠부씰 3탄 재입고' (2026-11-28)",
+          "url": "https://x.com/yondo_official/status/2126589466903302210"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chiikawa-baby-the-hyundai-seoul",
+      "name": "치이카와 베이비 팝업",
+      "type": "popup",
+      "status": "ended",
+      "region": "서울",
+      "address": "서울 영등포구 여의대로 108",
+      "place": "더현대 서울 5층 에픽서울",
+      "lat": 37.5259638,
+      "lng": 126.9284184,
+      "geoPrecision": "building",
+      "hours": "월~목 10:30~20:00, 금~일 10:30~20:30",
+      "phone": null,
+      "startDate": "2026-02-04",
+      "endDate": "2026-02-19",
+      "reservation": "사전 예약 없이 현장 웨이팅",
+      "note": "베이비 콘셉트 치이카와 팝업으로 2026-02-19에 종료되었습니다. 사전예약 없이 현장 웨이팅으로 운영했습니다.",
+      "sources": [
+        {
+          "title": "팝가 매거진 - 치이카와 베이비 팝업 후기",
+          "url": "https://popga.co.kr/content/magazine/109"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chiikawa-sushi-musinsa-seongsu",
+      "name": "치이카와 스시 팝업",
+      "type": "popup",
+      "status": "ended",
+      "region": "서울",
+      "address": "서울 성동구 성수이로 74",
+      "place": "무신사 스토어 성수",
+      "lat": 37.5404,
+      "lng": 127.0559,
+      "geoPrecision": "approx",
+      "hours": "매일 11:00~22:00",
+      "phone": null,
+      "startDate": "2026-08-01",
+      "endDate": "2026-08-14",
+      "reservation": "8/1~7 사전예약(팝콘D플레이·29CM), 8/8~14 현장 입장",
+      "note": "초밥 콘셉트의 치이카와 팝업으로 2026-08-14에 종료되었습니다. 지도 위치는 대략적입니다.",
+      "sources": [
+        {
+          "title": "무신사 - 치이카와 스시 팝업 안내",
+          "url": "https://www.musinsa.com/content/1526871092866249930"
+        },
+        {
+          "title": "대학내일 - 팝업 일정",
+          "url": "https://www.univ20.com/FunCalendar/Detail/1452"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chiikawa-clinic-the-hyundai-seoul",
+      "name": "치이카와 클리닉 팝업",
+      "type": "popup",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 영등포구 여의대로 108",
+      "place": "더현대 서울 5층 웨이브서울",
+      "lat": 37.5259638,
+      "lng": 126.9284184,
+      "geoPrecision": "building",
+      "hours": "월~목 10:30~20:00, 금~일 10:30~20:30 (2027-01-01 휴점)",
+      "phone": null,
+      "startDate": "2026-11-27",
+      "endDate": "2027-01-10",
+      "reservation": "100% 사전예약제(대원미디어 팝콘D플레이 회원). 2차 예약 입장 12/11~1/10. 현장 예약·대기 원칙적 없음.",
+      "note": "병원 콘셉트의 치이카와 팝업(대원미디어)으로 전 회차 사전예약제입니다. 2027-01-01은 휴점입니다.",
+      "sources": [
+        {
+          "title": "팝가 - 치이카와 클리닉 팝업",
+          "url": "https://www.popga.co.kr/popup/17712"
+        },
+        {
+          "title": "팝가 매거진 - 치이카와 클리닉",
+          "url": "https://popga.co.kr/content/magazine/587"
+        },
+        {
+          "title": "데이포유 - 치이카와 검색",
+          "url": "https://dayforyou.com/getScheduleList?keyword=%EC%B9%98%EC%9D%B4%EC%B9%B4%EC%99%80&status=all"
+        },
+        {
+          "title": "팝콘D플레이 - 2차 예약 안내",
+          "url": "https://www.popcondplay.com/ip/news/7"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "keychi-lotteworld-jamsil",
+      "name": "키치캐치 롯데월드몰 (캐릭터 소품샵 팝업)",
+      "type": "popup",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 송파구 올림픽로 300",
+      "place": "롯데월드몰 5층",
+      "lat": 37.51387025,
+      "lng": 127.10374272,
+      "geoPrecision": "exact",
+      "hours": "몰 운영시간 10:30~22:00 (매장별 상이)",
+      "phone": null,
+      "startDate": "2026-12-09",
+      "endDate": "2027-01-31",
+      "reservation": null,
+      "note": "치이카와 인형·키링·가습기를 판매하는 캐릭터 소품샵 팝업으로 2026-12-09에 시작했습니다. 블로그가 층을 5층과 6층으로 달리 적어 방문 전 확인이 필요합니다.",
+      "sources": [
+        {
+          "title": "흔 블로그 '잠실 롯데월드몰 키치캐치' (2026-12-13)",
+          "url": "https://m.blog.naver.com/heunnn_/224514509521"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nagano-market-centum-busan",
+      "name": "나가노마켓 팝업(농담곰·먼작귀)",
+      "type": "popup",
+      "status": "ended",
+      "region": "부산",
+      "address": "부산 해운대구 센텀남대로 35",
+      "place": "신세계백화점 센텀시티점 지하 2층 하이퍼스테이지",
+      "lat": 35.1687608,
+      "lng": 129.1296435,
+      "geoPrecision": "building",
+      "hours": "월~목 10:30~20:00, 금~일 10:30~20:30 (9/24~25 휴무)",
+      "phone": null,
+      "startDate": "2026-09-18",
+      "endDate": "2026-10-04",
+      "reservation": "네이버 사전예약 + 현장 접수 순차 입장(보도)",
+      "note": "나가노 작가의 공식 굿즈 브랜드 나가노마켓 팝업(치이카와·농담곰)으로 2026-10-04에 종료되었습니다.",
+      "sources": [
+        {
+          "title": "글로벌이코노믹 - 신세계 센텀시티 팝업",
+          "url": "https://www.g-enews.com/article/General-News/2026/09/20260922163140543537f21df127_1"
+        },
+        {
+          "title": "팝가 - 나가노마켓 팝업",
+          "url": "https://popga.co.kr/popup/8927"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chiikawa-baby-centum-busan",
+      "name": "치이카와 베이비 팝업 IN 부산",
+      "type": "popup",
+      "status": "ended",
+      "region": "부산",
+      "address": "부산 해운대구 센텀남대로 35",
+      "place": "신세계백화점 센텀시티점 지하 2층 하이퍼그라운드",
+      "lat": 35.1687608,
+      "lng": 129.1296435,
+      "geoPrecision": "building",
+      "hours": "월~목 10:30~20:00, 금~일 10:30~20:30",
+      "phone": null,
+      "startDate": "2026-04-30",
+      "endDate": "2026-05-17",
+      "reservation": "사전예약 우선, 잔여분 현장 예약, 이후 나우웨이팅 선착순",
+      "note": "부산에서 열린 치이카와 베이비 팝업으로 2026-05-17에 종료되었습니다.",
+      "sources": [
+        {
+          "title": "팝가 - 치이카와 베이비 팝업(부산)",
+          "url": "https://popga.co.kr/popup/6550"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "aoki-chiisho-the-hyundai-daegu",
+      "name": "아오키 치이상점 팝업 - 대구",
+      "type": "popup",
+      "status": "ended",
+      "region": "대구",
+      "address": "대구 중구 달구벌대로 2077",
+      "place": "더현대 대구 9층 더 포럼 by 하이메 아욘",
+      "lat": 35.8666782,
+      "lng": 128.5906009,
+      "geoPrecision": "building",
+      "hours": "월~목 10:30~20:00, 금~일 10:30~20:30",
+      "phone": null,
+      "startDate": "2026-04-04",
+      "endDate": "2026-04-19",
+      "reservation": null,
+      "note": "여러 캐릭터를 다룬 셀렉트숍 팝업으로 2026-04-19에 종료되었습니다. 치이카와 편지지 세트 증정만 확인되며 치이카와 전문 팝업은 아닙니다.",
+      "sources": [
+        {
+          "title": "팝가 - 아오키 치이상점 팝업 대구",
+          "url": "https://popga.co.kr/popup/6046"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nagano-market-gwangju-shinsegae",
+      "name": "나가노마켓 POP UP SHOP (광주신세계)",
+      "type": "popup",
+      "status": "upcoming",
+      "region": "광주",
+      "address": "광주 서구 무진대로 932",
+      "place": "광주신세계 본관 B1 이벤트홀",
+      "lat": 35.1605979,
+      "lng": 126.8826447,
+      "geoPrecision": "building",
+      "hours": "월~목 10:30~20:00, 금~일 10:30~20:30",
+      "phone": null,
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-31",
+      "reservation": null,
+      "note": "농담곰·치이카와 굿즈 팝업으로 2026-12-18부터 열립니다.",
+      "sources": [
+        {
+          "title": "팝가 - 나가노마켓 POP UP SHOP 광주신세계",
+          "url": "https://popga.co.kr/zh/popup/20981"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chiikawa-christmas-lotte-jungdong",
+      "name": "먼작귀 '치이카와' with 크리스마스 팝업",
+      "type": "popup",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 부천시 원미구 길주로 300",
+      "place": "롯데백화점 중동점 1층 더웨이브 행사장",
+      "lat": 37.5025782,
+      "lng": 126.7752674,
+      "geoPrecision": "building",
+      "hours": "평일 10:30~20:00, 금~일·공휴일 10:30~20:30",
+      "phone": null,
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-17",
+      "reservation": null,
+      "note": "롯데백화점 중동점 1층에서 열리는 치이카와 크리스마스 팝업으로 2026-12-17까지로 안내됩니다. 12월 25일까지로 안내한 곳도 있어 방문 전 확인 필요.",
+      "sources": [
+        {
+          "title": "데이포유 - 먼작귀 치이카와 with 크리스마스",
+          "url": "https://dayforyou.com/getDetail?scheduleSeq=42667"
+        },
+        {
+          "title": "데이포유 - 굿즈플래너 치이카와 with 크리스마스",
+          "url": "https://dayforyou.com/getDetail?scheduleSeq=42419"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "blocky-hyundai-pangyo",
+      "name": "블로키 (현대백화점 판교점 5층)",
+      "type": "popup",
+      "status": "unverified",
+      "region": "경기",
+      "address": "경기 성남시 분당구 판교역로146번길 20",
+      "place": "현대백화점 판교점 5층(에스컬레이터 옆)",
+      "lat": 37.3925033,
+      "lng": 127.1121735,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "현대백화점 판교점 5층 팝업 매장으로 치이카와 포스터·엽서·캔뱃지·키링을 판매한다는 2026-12-03 후기가 있습니다. 운영 종료일 미확인.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '판교현백 치이카와 굿즈 사는 곳ㅣ나가노마켓 팝업 실패했다면 5층 블로키로!' (2026-12-03)",
+          "url": "https://blog.naver.com/cloudy_studio/224502156900"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "everland-chiikawa-holiday-wish",
+      "name": "에버랜드 × 먼작귀 홀리데이 위시",
+      "type": "popup",
+      "status": "upcoming",
+      "region": "경기",
+      "address": "경기 용인시 처인구 포곡읍 에버랜드로 199",
+      "place": "에버랜드 그랜드엠포리엄·메모리얼샵",
+      "lat": 37.2919736,
+      "lng": 127.2026173,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": "2026-12-19",
+      "endDate": "2027-03-24",
+      "reservation": "입장권 필요",
+      "note": "입장권이 필요한 행사로, 그랜드엠포리엄·메모리얼샵에서 먼작귀 MD를 판매합니다. 지도 위치는 에버랜드 일대 기준입니다.",
+      "sources": [
+        {
+          "title": "에버랜드 - 홀리데이 위시",
+          "url": "https://web.everland.com/pick/2026/holiday-wish/index.html"
+        },
+        {
+          "title": "에버랜드 - 먼작귀 MD 안내",
+          "url": "https://web.everland.com/pick/2026/holiday-wish/retail.html"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "caribbean-bay-chiikawa-winter-spa-cabi",
+      "name": "캐리비안 베이 × 먼작귀 윈터 스파 캐비",
+      "type": "popup",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 용인시 처인구 포곡읍 에버랜드로 199",
+      "place": "캐리비안 베이",
+      "lat": 37.2919736,
+      "lng": 127.2026173,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": "2026-12-03",
+      "endDate": "2027-03-01",
+      "reservation": "입장권 필요",
+      "note": "입장권이 필요한 행사로, 나비오 매장에서 먼작귀 MD를 판매합니다. 지도 위치는 에버랜드 일대 기준입니다.",
+      "sources": [
+        {
+          "title": "에버랜드 - 윈터 스파 캐비",
+          "url": "https://web.everland.com/pick/2026/winter-spa-cabi/index.html"
+        },
+        {
+          "title": "에버랜드 - 먼작귀 MD 안내",
+          "url": "https://web.everland.com/pick/2026/winter-spa-cabi/md.html"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mygoods-lotte-jeonju",
+      "name": "FIND MY HAPPY 마이굿쯔 (롯데백화점 전주점)",
+      "type": "popup",
+      "status": "ended",
+      "region": "전북",
+      "address": "전북 전주시 완산구 온고을로 2",
+      "place": "롯데백화점 전주점 6층 행사장",
+      "lat": 35.8344975,
+      "lng": 127.1219231,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": "2026-10-09",
+      "endDate": "2026-10-22",
+      "reservation": null,
+      "note": "먼작귀 신제품(3,500~28,000원)을 포함한 여러 캐릭터 판매 팝업으로 2026-10-22에 종료되었습니다.",
+      "sources": [
+        {
+          "title": "데이포유 - 마이굿쯔 전주",
+          "url": "https://www.dayforyou.com/getDetail?scheduleSeq=39768"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hidden-blind-box-mini-mart-myeongdong",
+      "name": "HIDDEN BLIND BOX MINI MART (명동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 중구 명동10길 23",
+      "place": "지암빌딩 1층(굿즈)·2층(가챠)",
+      "lat": 37.5628596,
+      "lng": 126.9856509,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 꿀벌 우사기 등 인형·굿즈를 판매합니다(2026-11-10 후기 기준).",
+      "sources": [
+        {
+          "title": "순하 블로그 '명동성당 근처 치이카와 꿀벌 우사기 굿즈샵' (2026-11-10)",
+          "url": "https://m.blog.naver.com/soonha22/224471929726"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sangsangmadang-hongdae",
+      "name": "KT&G 상상마당 홍대 (굿즈샵)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 어울마당로 65",
+      "place": "상상마당빌딩",
+      "lat": 37.5509886,
+      "lng": 126.9210678,
+      "geoPrecision": "building",
+      "hours": "매일 11:00~21:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 파우치·스티커·포카 홀더·볼펜·키링을 판매합니다(2026-10-24 후기 기준).",
+      "sources": [
+        {
+          "title": "그리닝 블로그 '홍대 치이카와 굿즈샵 직접 방문한 6곳' (2026-10-24)",
+          "url": "https://m.blog.naver.com/chdnjs4088/224452383986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gacha-ocean-hongdae",
+      "name": "가챠오션 홍대점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 마포구 어울마당로 134",
+      "place": "3층",
+      "lat": 37.5559066,
+      "lng": 126.9248873,
+      "geoPrecision": "building",
+      "hours": "10:00~24:00 (요일별 상이 가능)",
+      "phone": "0507-1311-6352",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 미니 콜렉트북 키홀더가 목록에 있으나 취급 시점은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '가챠오션 홍대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/c94c3513-6179-4080-9bde-adaa95e6d169"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "time-gacha-geondae",
+      "name": "건대가챠샵 타임 건대점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 광진구 아차산로33길 22",
+      "place": "1층",
+      "lat": 37.5412224,
+      "lng": 127.070366,
+      "geoPrecision": "building",
+      "hours": "24시간",
+      "phone": "0507-1373-9981",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 오쵸코(술잔) 3, 미니 콜렉트북 키홀더를 취급하며 가장 최근 입고는 2026-12-16입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '건대가챠샵 타임 건대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/eba53b9f-074e-4442-a905-4b1f95720dfa"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gogo-gacha-sindorim",
+      "name": "고고가챠 신도림점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "지하1층",
+      "lat": 37.5070438,
+      "lng": 126.8902273,
+      "geoPrecision": "building",
+      "hours": "10:30~21:00 (요일별 상이 가능)",
+      "phone": "0507-1325-7411",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 코인 실린더를 취급하며 입고는 2026-11-19경 확인됩니다. 신도림 테크노마트 휴무일(둘째·넷째 주 화요일)에는 쉽니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '고고가챠 신도림점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/0dc32faf-daaf-4287-a7df-c45b48709ff7"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kyobo-gardenfive",
+      "name": "교보문고 가든파이브점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 송파구 충민로 66",
+      "place": "가든파이브",
+      "lat": 37.4787379,
+      "lng": 127.1209135,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 스트레스 키링과 문구류를 판매합니다(2026-12-17 후기 기준).",
+      "sources": [
+        {
+          "title": "윤씨 블로그 '장지역 문정동에서도 치이카와 토벌' (2026-12-17)",
+          "url": "https://m.blog.naver.com/yunssiii/224520015586"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nyanyaland-hongdae",
+      "name": "냐냐랜드",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 와우산로27길 28",
+      "place": "지하1층 102호",
+      "lat": 37.5544927,
+      "lng": 126.9269422,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": "0507-1380-5637",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·스티커·가방·홀더를 판매합니다(2026-11-20 후기 기준).",
+      "sources": [
+        {
+          "title": "방딩이 블로그 '홍대 치이카와 토벌 냐냐랜드·꽁실샵' (2026-11-20)",
+          "url": "https://m.blog.naver.com/hyeridiary/224484068472"
+        },
+        {
+          "title": "냐냐랜드 X '치이카와 일부 재고 안내' (2026-10-25)",
+          "url": "https://x.com/nyanyaland_hd/status/2114173538106282390"
+        },
+        {
+          "title": "시아맘 블로그 '서울 치이카와 굿즈 성지 12곳' (2026-11-01)",
+          "url": "https://m.blog.naver.com/sia_mom2025/224461522729"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nijigen-kukjeon",
+      "name": "니지겐상회 (국제전자센터)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "국제전자센터 8층",
+      "lat": 37.4848446,
+      "lng": 127.0178303,
+      "geoPrecision": "building",
+      "hours": "상가 10:00~20:00 (점포별 상이, 매달 1·3번째 일요일 휴무)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "랜덤 아크릴 키링(3,500원)과 먼작귀 카메라 키링(9,000원)을 판매한다는 2026-11 중순 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "시아맘 블로그 '국제전자센터 치이카와 굿즈 지도' (2026-11-15)",
+          "url": "https://m.blog.naver.com/sia_mom2025/224477533707"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dabit-gacha-seoulsup",
+      "name": "다비츠가챠 서울숲점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 성동구 서울숲6길 10",
+      "place": "1층",
+      "lat": 37.5476198,
+      "lng": 127.0426925,
+      "geoPrecision": "building",
+      "hours": "09:00~21:00 (요일별 상이 가능)",
+      "phone": "0507-1464-4468",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 오스와리 누이구루미(9,000원)를 취급하며 2026-10-17 입고가 확인됩니다. 주소와 층은 방문 전 확인해 주세요.",
+      "sources": [
+        {
+          "title": "가챠맵 '다비츠가챠 서울숲점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/79d22529-e87e-4f8a-a425-e8c2b6b3d815"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "daol-store-yeonnam",
+      "name": "다올상점 연남점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 동교로46길 14",
+      "place": null,
+      "lat": 37.5623463,
+      "lng": 126.9254911,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 신상·재입고 굿즈와 베이비 쿠지를 판매합니다(2026-11-20 기준).",
+      "sources": [
+        {
+          "title": "다올상점 인스타 '치이카와 베이비 쿠지' (2026-11-20)",
+          "url": "https://www.instagram.com/p/Df6yyOREm5G/"
+        },
+        {
+          "title": "다올상점 인스타 '치이카와 신상 및 재입고' (2026-11-17)",
+          "url": "https://www.instagram.com/p/Df1kN1xkry6/"
+        },
+        {
+          "title": "블로그 '연남동 치이카와 토벌샵' (2026-11-18)",
+          "url": "https://blog.naver.com/mohette/224481714441"
+        },
+        {
+          "title": "타쿠로드 다올상점 연남점",
+          "url": "https://www.takuroad.kr/shop/daolsangjeom-yeonnamjeom"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thecocogoods-hongdae",
+      "name": "더꼬꼬굿즈 홍대점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 와우산로27길 68",
+      "place": "3층",
+      "lat": 37.5554711,
+      "lng": 126.9251385,
+      "geoPrecision": "building",
+      "hours": "12:00~20:30 (요일별 상이 가능)",
+      "phone": "0507-1342-3129",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 클립 누이구루미, 립 캡 마스코트 등을 취급하며 가장 최근 입고는 2026-12-16입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '더꼬꼬굿즈 홍대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/315fa5af-6f75-4484-9bc8-6d54222b6ae0"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "the-kuh-hongdae",
+      "name": "더쿠 홍대입구점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 홍익로6길 38",
+      "place": "지하1층",
+      "lat": 37.5558622,
+      "lng": 126.9237666,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00 (요일별 상이 가능)",
+      "phone": "070-7808-8869",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 오쿠루미 마스코트 참, 스시 키홀더, 라메 아크릴 키홀더, 호텔 키 홀더를 취급하며 입고 갱신은 2026-12 중순입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '더쿠 홍대입구점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/761fa0dd-4870-4fdf-a535-37d671674f63"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thekuh-house-kukjeon",
+      "name": "더쿠하우스 (국제전자센터)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "국제전자센터 9층",
+      "lat": 37.4848446,
+      "lng": 127.0178303,
+      "geoPrecision": "building",
+      "hours": "상가 10:00~20:00 (점포별 상이, 매달 1·3번째 일요일 휴무)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형이 벽 한가득이라는 2026-11 중순 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "시아맘 블로그 '국제전자센터 치이카와 굿즈 지도' (2026-11-15)",
+          "url": "https://m.blog.naver.com/sia_mom2025/224477533707"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "doremiland-hongdae-2",
+      "name": "도레미랜드 2호점 (홍대)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 신촌로4길 22-22",
+      "place": "2층",
+      "lat": 37.5574918,
+      "lng": 126.9272606,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00",
+      "phone": "0507-1439-9037",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈 입고 소식이 매장 계정에 올라옵니다(2026-12-11 안내). 재고는 수시로 바뀝니다.",
+      "sources": [
+        {
+          "title": "팝가 매거진 '치이카와샵 용산점 예약 실패했다면? 대신 가볼 서울 굿즈샵 6곳' (2026-12-11)",
+          "url": "https://popga.co.kr/content/magazine/705"
+        },
+        {
+          "title": "타쿠로드 - 도레미랜드 홍대 2호점",
+          "url": "https://www.takuroad.kr/shop/doremiraendeu-hongdae2hojeom"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "doremiland-hongdae-1",
+      "name": "도레미랜드 본점 (홍대)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 신촌로4길 22-14",
+      "place": "3층",
+      "lat": 37.5573309,
+      "lng": 126.9275914,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00 (요일별 상이 가능)",
+      "phone": "0507-1479-9027",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형(버섯 인형 등)을 취급하며 2026-10-24 방문 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '도레미랜드 본점 (홍대)' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/859dabe7-aad8-4638-b88c-148bc1abb1a8"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        },
+        {
+          "title": "그리닝 블로그 '홍대 치이카와 굿즈샵 직접 방문한 6곳' (2026-10-24)",
+          "url": "https://m.blog.naver.com/chdnjs4088/224452383986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dongah-toy-changsin",
+      "name": "동아완구 (창신동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 종로구 종로52길 5",
+      "place": "동대문문구완구종합시장 (창신동 374-2)",
+      "lat": 37.57188001,
+      "lng": 127.01294988,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 모니터 랜덤 피규어(4,000원)와 아크릴 스탠드(2,400원) 구매 후기가 2026-11 하순에 있습니다. 도매 시장 안 매장입니다.",
+      "sources": [
+        {
+          "title": "배벳 블로그 '치이카와 가챠 하러 동대문 갔는데' (2026-11-25)",
+          "url": "https://m.blog.naver.com/baevet0250/224488985769"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "ttansol-kukjeon",
+      "name": "딴솔샵 (국제전자센터)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "국제전자센터 8층",
+      "lat": 37.4848446,
+      "lng": 127.0178303,
+      "geoPrecision": "building",
+      "hours": "상가 10:00~20:00 (점포별 상이, 매달 1·3번째 일요일 휴무)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "자체 치이카와 쿠지와 스티커·파우치를 판매합니다(2026-11-15 후기 기준).",
+      "sources": [
+        {
+          "title": "의젓한챱츄 블로그 '국제전자센터 굿즈샵 추천 3곳' (2026-11-06)",
+          "url": "https://m.blog.naver.com/matoo_/224466958007"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "rashinban-seoul-1",
+      "name": "라신반 서울1호점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 와우산로 100",
+      "place": "1층",
+      "lat": 37.552854,
+      "lng": 126.9246175,
+      "geoPrecision": "exact",
+      "hours": "12:00~20:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "중고 애니메이션 굿즈점으로 치이카와 입고 소식이 올라옵니다(2026-12-11 안내). 재고는 수시로 바뀝니다.",
+      "sources": [
+        {
+          "title": "팝가 매거진 '치이카와샵 용산점 예약 실패했다면? 대신 가볼 서울 굿즈샵 6곳' (2026-12-11)",
+          "url": "https://popga.co.kr/content/magazine/705"
+        },
+        {
+          "title": "라신반 매장 정보",
+          "url": "https://goods-route.com/shop/rasinban-seoul1hojeom"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "menamejojo-sindorim",
+      "name": "메나미죠죠 신도림점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "지하1층 39호",
+      "lat": 37.5070438,
+      "lng": 126.8902273,
+      "geoPrecision": "building",
+      "hours": "10:30~21:00 (요일별 상이 가능)",
+      "phone": "02-2111-1889",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 오쵸코(술잔) 3, 인어섬의 비밀 메지루시 볼펜·샤프, 봉봉드롭 스티커 등을 취급하며 입고는 2026-12-05, 방문 후기는 2026-12-07입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '메나미죠죠 신도림점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/b1f4740f-a53e-4b0f-b60f-ae215741c577"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        },
+        {
+          "title": "구르미 블로그 '신도림 치이카와 굿즈샵 정리' (2026-12-07)",
+          "url": "https://m.blog.naver.com/bebe01_/224507458986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mellow-garosugil",
+      "name": "멜로우 (가로수길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 강남구 강남대로156길 46",
+      "place": null,
+      "lat": 37.5190031,
+      "lng": 127.0226127,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·키캡·문구류를 판매합니다(2026-11-25 후기 기준).",
+      "sources": [
+        {
+          "title": "방깎토 블로그 '강남 치이카와 소품샵 멜로우' (2026-11-25)",
+          "url": "https://m.blog.naver.com/o3o_4284/224491218704"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "monoshop-seongsu",
+      "name": "모노샵 성수점 (팝콘D스퀘어)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 성동구 연무장길 37-29",
+      "place": "팝콘D스퀘어 성수 3층",
+      "lat": 37.54366637,
+      "lng": 127.0537387,
+      "geoPrecision": "exact",
+      "hours": "11:00~20:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "대원미디어가 운영하는 매장으로, 2026-12-11부터 요일별로 치이카와 신상품을 일일 한정 수량으로 판매합니다.",
+      "sources": [
+        {
+          "title": "타쿠로드 - 모노샵 성수점",
+          "url": "https://www.takuroad.kr/shop/monosyap-seongsujeom"
+        },
+        {
+          "title": "블로그 '[팝콘D스퀘어 성수] 치이카와 신상 굿즈 입고' (2026-12-11)",
+          "url": "https://m.blog.naver.com/woalek85/224512878450"
+        },
+        {
+          "title": "팝콘D스퀘어 모노샵 인스타 (2026-12-13)",
+          "url": "https://www.instagram.com/p/Dg3zTL3GKYt/"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "moeda-kukjeon",
+      "name": "모에다 국전점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "3층",
+      "lat": 37.4847316,
+      "lng": 127.0178038,
+      "geoPrecision": "building",
+      "hours": "10:00~20:00 (요일별 상이 가능)",
+      "phone": "0507-1319-0970",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 누이구루미 BIG, 저금통, 소프비 피규어 4를 취급하며 최근 입고는 2026-11-21경입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '모에다 국전점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/6fe72d2b-61bb-49f6-a55b-aaa63a2b5c13"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "이지노믹스 블로그 (모에다 국전점 치이카와 12종 기록, 2026-11-08)",
+          "url": "https://m.blog.naver.com/youyou_0601_/224468901569"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mumo-store-seongsu",
+      "name": "무모한상점 성수점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 성동구 왕십리로6길 14-1",
+      "place": "1층",
+      "lat": 37.5458006,
+      "lng": 127.0462424,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": "0507-1331-3965",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈를 판매합니다(2026-11-02 기준).",
+      "sources": [
+        {
+          "title": "무모한상점 인스타 '치이카와 매운 카레 마코 입고' (2026-11-02)",
+          "url": "https://www.instagram.com/p/DfOVSnMlKbG/"
+        },
+        {
+          "title": "블로그 '성수동 놀거리 성수소품샵 무모한상점'",
+          "url": "https://blog.naver.com/della_s/223826500960"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mumo-store-hyehwa",
+      "name": "무모한상점 혜화점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 종로구 낙산길 27",
+      "place": "1층",
+      "lat": 37.58067968,
+      "lng": 127.00584511,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·마스코트를 판매한다는 2026-11-24 후기가 있으나 현재 취급 여부는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "아리아 블로그 '혜화 소품샵 무모한상점 후기' (2026-11-24)",
+          "url": "https://m.blog.naver.com/aria2890/224489760338"
+        },
+        {
+          "title": "무모한상점 인스타 (2026-11-02)",
+          "url": "https://www.instagram.com/p/DfOVSnMlKbG/"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "miniso-cheongnyangni",
+      "name": "미니소 롯데몰 벨리타운 청량리",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 동대문구 왕산로 200",
+      "place": "롯데몰 벨리타운 청량리 B1",
+      "lat": 37.5797474,
+      "lng": 127.0557043,
+      "geoPrecision": "building",
+      "hours": "10:30~22:00",
+      "phone": "02-3707-4408",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 상품 판매 안내가 2026-11-13에 있었습니다. 재고는 수시로 바뀝니다.",
+      "sources": [
+        {
+          "title": "팝가 매거진 '치이카와샵 용산점 예약 실패했다면? 대신 가볼 서울 굿즈샵 6곳' (2026-12-11)",
+          "url": "https://popga.co.kr/content/magazine/705"
+        },
+        {
+          "title": "미니소 공식 매장 소개",
+          "url": "https://www.minisokorea.co.kr/s-projects-basic"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "miniso-hongdae",
+      "name": "미니소 홍대점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 양화로 162",
+      "place": "좋은사람들빌딩 지하 1~2층",
+      "lat": 37.5563863,
+      "lng": 126.9238407,
+      "geoPrecision": "building",
+      "hours": "10:00~22:00",
+      "phone": "0507-1494-9067",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "미니소×치이카와 콜라보 상품을 판매하며 최근 판매 안내는 2026-12-11입니다. 신상품은 품절이 빠르니 재고는 매장에 확인해 주세요.",
+      "sources": [
+        {
+          "title": "팝가 매거진 '치이카와샵 용산점 예약 실패했다면? 대신 가볼 서울 굿즈샵 6곳' (2026-12-11)",
+          "url": "https://popga.co.kr/content/magazine/705"
+        },
+        {
+          "title": "국제뉴스 '미니소 부산점 치이카와 한정판 판매' (2026-10-28)",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3735145"
+        },
+        {
+          "title": "X 게시물 '미니소 × 치이카와 할로윈 시리즈, 판매 매장 미니소 홍대점 단독' (10월 10일 안내)",
+          "url": "https://x.com/gihaha78900/status/2108483363590021170"
+        },
+        {
+          "title": "타쿠로드 - 미니소 홍대점",
+          "url": "https://www.takuroad.kr/shop/miniso-hongdaejeom"
+        },
+        {
+          "title": "미니소 공식 매장 소개",
+          "url": "https://www.minisokorea.co.kr/s-projects-basic"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "minitoy-yeongdeungpo",
+      "name": "미니토이 프리미엄 가챠샵 (영등포역 방면)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 영등포구 경인로 지하 843",
+      "place": "영등포역 지하쇼핑센터",
+      "lat": 37.51646301,
+      "lng": 126.90665909,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와·우사기 가챠와 피규어가 많다는 2026-12 초 후기가 있습니다. 2026-11 후기에서는 치이카와 가챠가 품절이었습니다.",
+      "sources": [
+        {
+          "title": "박굥 블로그 '영등포 치이카와 우사기 굿즈 판매처 3곳' (2026-12-04)",
+          "url": "https://m.blog.naver.com/onlypkylove/224502689372"
+        },
+        {
+          "title": "영등포 치이카와 토벌일지 (2026-11)",
+          "url": "https://m.blog.naver.com/yyoumi4854/224461131912"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "byeolboreo-gacha-geondae",
+      "name": "별보러가챠 건대점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 광진구 능동로 131",
+      "place": "지하1층",
+      "lat": 37.542693,
+      "lng": 127.0716161,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00 (요일별 상이 가능)",
+      "phone": "0507-1313-0799",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인어섬의 비밀 후리후리 헤드 피규어 1·2가 2026-10-27에 입고됐고 품절로 표시되어 있습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '별보러가챠 건대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/87ac85c3-ca54-44fe-9b63-ccfa9c5218ca"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "brother-goods-geondae",
+      "name": "브라더굿즈 건대점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 광진구 동일로22길 86",
+      "place": "1층",
+      "lat": 37.5411239,
+      "lng": 127.0688073,
+      "geoPrecision": "building",
+      "hours": "24시간",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 립 캡 마스코트가 판매 목록에 있으나 입고 시점은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '브라더굿즈 건대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/f4cd47e4-4857-4f04-b637-8b83274c9c2e"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "brother-goods-kukjeon-3023",
+      "name": "브라더굿즈 국전점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "3층 3023호",
+      "lat": 37.4847316,
+      "lng": 127.0178038,
+      "geoPrecision": "building",
+      "hours": "10:00~20:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 소프비 피규어 4가 판매 목록에 있으나 입고 시점은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '브라더굿즈 국전점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/7b1fadb2-1bec-4954-8e29-c3f2cd785cee"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "bloomy-store-yeonnam",
+      "name": "블루미스토어",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 동교로38길 20",
+      "place": null,
+      "lat": 37.5619229,
+      "lng": 126.9252807,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 크리스마스 신상 등 굿즈를 판매합니다(2026-12 후기 기준).",
+      "sources": [
+        {
+          "title": "블루미스토어 인스타 '치이카와 크리스마스 신상 입고' (2026-11-12)",
+          "url": "https://www.instagram.com/p/DfohUECIYBb/"
+        },
+        {
+          "title": "블로그 '연남동 치이카와 소품샵 블루미스토어' ",
+          "url": "https://blog.naver.com/okgirl27/224505415139"
+        },
+        {
+          "title": "타쿠로드 블루미스토어",
+          "url": "https://www.takuroad.kr/shop/beulrumiseutoeo"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sekaegwaja-hongdae",
+      "name": "세계과자할인점 홍대",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 어울마당로 137",
+      "place": "1층",
+      "lat": 37.5564448,
+      "lng": 126.9251445,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "과자 할인점에서 치이카와 볼펜·샤프·피규어·저금통·가방걸이를 진열한 것이 2026-10-24 후기로 확인됩니다.",
+      "sources": [
+        {
+          "title": "그리닝 블로그 '홍대 치이카와 굿즈샵 직접 방문한 6곳' (2026-10-24)",
+          "url": "https://m.blog.naver.com/chdnjs4088/224452383986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "soyou-gacha-guro",
+      "name": "소유가챠 구로점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 구로중앙로7길 25",
+      "place": "1층 더코너 24 옆",
+      "lat": 37.4907635,
+      "lng": 126.8907907,
+      "geoPrecision": "building",
+      "hours": "13:00~20:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 클립 누이구루미 1·2, 구름 위에서 잘자 라이트를 취급하며 마지막으로 확인한 입고는 2026-11-22입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '소유가챠 구로점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/50143ef6-ea85-4cf2-be4f-26e2a2a4fa2b"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "skytoy-kukjeon-3127",
+      "name": "스카이토이 국전점(3127호)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "3층 3127호",
+      "lat": 37.4847316,
+      "lng": 127.0178038,
+      "geoPrecision": "building",
+      "hours": "10:00~20:00 (요일별 상이 가능)",
+      "phone": "0507-1481-0107",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 컬러풀 토트백이 판매 목록에 있으나 입고 시점은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '스카이토이 국전점(3127호)' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/5a1c7a6e-96d5-4766-b315-cf3bb619c054"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        },
+        {
+          "title": "이지노믹스 블로그 (토이스카이 국전점 치이카와 12종 기록, 2026-11-08)",
+          "url": "https://m.blog.naver.com/youyou_0601_/224468901569"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "stress-lab-yeongdeungpo",
+      "name": "스트레스해소연구소 (영등포 지하상가)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 영등포구 영중로 지하 20",
+      "place": "영등포로터리 지하쇼핑센터 (타임스퀘어~신세계 사이, 2번 출구 인근)",
+      "lat": 37.51728615,
+      "lng": 126.90618637,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 소품샵 입구 왼쪽 먼작귀 코너에 봉제 키링·필통·캔뱃지가 있다는 2026-12 초 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "박굥 블로그 '영등포 치이카와 우사기 굿즈 판매처 3곳' (2026-12-04)",
+          "url": "https://m.blog.naver.com/onlypkylove/224502689372"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "shiro-gacha-hongdae",
+      "name": "시로가챠 홍대점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 와우산로33길 23",
+      "place": "2층",
+      "lat": 37.5554394,
+      "lng": 126.9289636,
+      "geoPrecision": "building",
+      "hours": "11:00~20:00 (요일별 상이 가능)",
+      "phone": "0507-1406-4436",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인어섬의 비밀 후리후리 헤드 피규어, 모찌모찌 페이스 마스코트 2, 하트 러버 마스코트를 취급하며 마지막으로 확인한 입고는 2026-11-08입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '시로가챠 홍대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/68790b26-8e26-4804-bbe9-ca3e62345ad7"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "aoiroom-seongsu",
+      "name": "아오이룸(블루웨어) 성수점 (가챠샵)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 성동구 연무장길 13",
+      "place": "지하1층",
+      "lat": 37.5438212,
+      "lng": 127.0511643,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 오쵸코(술잔) 3을 취급하며 가장 최근 입고는 2026-12-14입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '아오이룸(블루웨어) 성수점 (가챠샵)' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/2a641e11-3d07-4591-8da5-91fbc189ae2d"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-garosugil",
+      "name": "아트박스 가로수길점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 강남구 도산대로 139",
+      "place": "제이타워 B동 지하 1층 3호",
+      "lat": 37.51825541,
+      "lng": 127.02352611,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 콤팩트샵·C단자 커버 등을 판매합니다(2026-12-01 후기 기준).",
+      "sources": [
+        {
+          "title": "Muravel 블로그 '[신사] 아트박스 가로수길점 치이카와' (2026-12-01)",
+          "url": "https://m.blog.naver.com/muravel/224499766830"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-gasan",
+      "name": "아트박스 가산현대아울렛점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 금천구 디지털로10길 9",
+      "place": "2층",
+      "lat": 37.4778026,
+      "lng": 126.8888968,
+      "geoPrecision": "building",
+      "hours": "매일 10:30~21:00",
+      "phone": "0507-1443-9702",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 그립톡·밴드·머리핀 등을 판매합니다(2026-12-17 후기 기준).",
+      "sources": [
+        {
+          "title": "여나여나해 블로그 '가산 아울렛 아트박스 치이카와 굿즈' (2026-12-17)",
+          "url": "https://m.blog.naver.com/dusghk2531/224519767286"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-myeongdong-gil",
+      "name": "아트박스 명동길점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 중구 남대문로 68",
+      "place": null,
+      "lat": 37.5628902,
+      "lng": 126.9852871,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 아크릴 스탠드(3,000원) 구매 후기가 2026-10-30에 있으며 이후 재고는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "배벳 블로그 '명동 아트박스 치이카와 굿즈 3곳' (2026-10-31)",
+          "url": "https://m.blog.naver.com/baevet0250/224459987785"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-times-square",
+      "name": "아트박스 영등포 타임스퀘어점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 영등포구 영중로 15",
+      "place": "타임스퀘어 내",
+      "lat": 37.5174567,
+      "lng": 126.9038878,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 콤팩트샵·디오라마 피규어·행운 키링을 판매합니다(2026-12-04 후기 기준).",
+      "sources": [
+        {
+          "title": "박굥 블로그 '영등포 치이카와 우사기 굿즈 판매처 3곳' (2026-12-04)",
+          "url": "https://m.blog.naver.com/onlypkylove/224502689372"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-gardenfive",
+      "name": "아트박스 현대아울렛 가든파이브점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 송파구 충민로 66",
+      "place": "현대아울렛 가든파이브점 몰관 3층",
+      "lat": 37.4787379,
+      "lng": 127.1209135,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 피규어·콤팩트샵·미니 커터칼·우사기 스트레스 인형을 판매합니다(2026-12-17 후기 기준).",
+      "sources": [
+        {
+          "title": "윤씨 블로그 '장지역 문정동에서도 치이카와 토벌' (2026-12-17)",
+          "url": "https://m.blog.naver.com/yunssiii/224520015586"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-hongdae-ak",
+      "name": "아트박스 홍대AK점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 양화로 188",
+      "place": "AK플라자 홍대 1층",
+      "lat": 37.55792,
+      "lng": 126.926135,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 문구와 우사기 머리핀 등을 판매합니다(2026-10-24 후기 기준).",
+      "sources": [
+        {
+          "title": "그리닝 블로그 '홍대 치이카와 굿즈샵 직접 방문한 6곳' (2026-10-24)",
+          "url": "https://m.blog.naver.com/chdnjs4088/224452383986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "anilabs-kukjeon",
+      "name": "애니랩스 국전점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "3층",
+      "lat": 37.4847316,
+      "lng": 127.0178038,
+      "geoPrecision": "building",
+      "hours": "11:00~20:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 자체 쿠지(지역 한정 파일럿 치이카와, 아사쿠사 하치와레 경품)를 취급한다는 2026-11 방문 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '애니랩스 국전점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/346ee34d-903e-4a03-b745-d4ade6383ef7"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "시아맘 블로그 '국제전자센터 치이카와 굿즈 지도' (2026-11-15)",
+          "url": "https://m.blog.naver.com/sia_mom2025/224477533707"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "aniport-sindorim",
+      "name": "애니포트 신도림점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "신도림 테크노마트 2층 56~59호",
+      "lat": 37.5068345,
+      "lng": 126.8902372,
+      "geoPrecision": "building",
+      "hours": "평일 18:00~21:00, 주말 12:00~21:00 (화요일 휴무 안내 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 봉제 마스코트·넨도로이드·랜덤 피규어와 크리스마스·베이커리·ANA 쿠지를 판매합니다(2026-12-07 후기 기준).",
+      "sources": [
+        {
+          "title": "아리아 블로그 '신도림 테크노마트 굿즈샵 애니포트' (2026-12-07)",
+          "url": "https://m.blog.naver.com/aria2890/224507224685"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yakuza-kuji-sindorim",
+      "name": "야쿠자쿠지 신도림점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "지하1층 267호,250호",
+      "lat": 37.5070438,
+      "lng": 126.8902273,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00 (요일별 상이 가능)",
+      "phone": "0507-1306-6323",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 미니 접시 컬렉션, 클립 누이구루미, 오스와리 누이구루미 등을 취급하며 최근 입고는 2026-11-20경입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '야쿠자쿠지 신도림점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/87b7d073-a36e-41c5-856f-41773f3edd42"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yongtaku-sindorim",
+      "name": "용타쿠 신도림점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "신도림 테크노마트 2층 에스컬레이터 앞",
+      "lat": 37.5068345,
+      "lng": 126.8902372,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00",
+      "phone": "0507-1349-2928",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "우사기·하치와레·모몽가·랏코 인형과 먼작귀 쿠지를 판매합니다(2026-12-15 후기 기준).",
+      "sources": [
+        {
+          "title": "아리아 블로그 '신도림 용타쿠 테크노마트' (2026-12-10)",
+          "url": "https://m.blog.naver.com/aria2890/224511291209"
+        },
+        {
+          "title": "POPPY EDIT 겨울 쿠지 (2026-12-15)",
+          "url": "https://m.blog.naver.com/141228_0/224516453830"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yongtaku-yongsan",
+      "name": "용타쿠 용산 본점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 용산구 한강대로 69",
+      "place": "용산 푸르지오써밋 상가동 지하 1층 105-2호",
+      "lat": 37.5273009,
+      "lng": 126.9653656,
+      "geoPrecision": "building",
+      "hours": "매일 12:00~21:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 봉제인형·키링·피규어와 치이카와 쿠지를 판매합니다(2026-12-15 후기 기준).",
+      "sources": [
+        {
+          "title": "아리아 블로그 '용산 용타쿠 치이카와 굿즈샵' (2026-12-09)",
+          "url": "https://m.blog.naver.com/aria2890/224509602519"
+        },
+        {
+          "title": "POPPY EDIT '용타쿠 치이카와 겨울 쿠지' (2026-12-15)",
+          "url": "https://m.blog.naver.com/141228_0/224516453830"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yongtaku-jamsil",
+      "name": "용타쿠 잠실점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 송파구 올림픽로32길 18-11",
+      "place": "2층 201호 (방이동 먹자골목 건물)",
+      "lat": 37.51407741,
+      "lng": 127.10883412,
+      "geoPrecision": "exact",
+      "hours": "12:00~21:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·키링 50종 이상과 크리스마스 한정 움직이는 트리 우사기를 판매한다는 2026-12 중순 후기가 있습니다. 도로명 주소와 호수는 출처에 없어 방문 전 확인이 필요합니다.",
+      "sources": [
+        {
+          "title": "시아맘 블로그 '잠실 방이동 숨은 대형 피규어샵' (2026-12-11)",
+          "url": "https://m.blog.naver.com/sia_mom2025/224512983268"
+        },
+        {
+          "title": "POPPY EDIT 겨울 쿠지 (2026-12-15)",
+          "url": "https://m.blog.naver.com/141228_0/224516453830"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "uuiyangpanjeom-gangbuk",
+      "name": "우이양판점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 강북구 도봉로102길 70",
+      "place": "1층",
+      "lat": 37.64023687,
+      "lng": 127.03313626,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 키링·마스코트·문구·2027 캘린더를 판매합니다(2026-11-11 후기 기준).",
+      "sources": [
+        {
+          "title": "지원 블로그 '강북/도봉/노원 치이카와 소품샵 우이양판점' (2026-11-11)",
+          "url": "https://m.blog.naver.com/qwerty0123-/224472729443"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "itstoy-kukjeon",
+      "name": "이츠토이 국전점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "3층",
+      "lat": 37.4847316,
+      "lng": 127.0178038,
+      "geoPrecision": "building",
+      "hours": "11:00~20:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "2026-11 블로그에 치이카와 가챠 15종이 소개됐으나 현재 재고와 입고 시점은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '이츠토이 국전점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/bfe62b7c-0d8f-4478-ad3e-d38fb1809c4c"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "이지노믹스 블로그 '국제전자센터 치이카와 굿즈 파는 곳' (2026-11-08)",
+          "url": "https://m.blog.naver.com/youyou_0601_/224468901569"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "eple-geondae",
+      "name": "이플 (EPLE) 건대",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 광진구 능동로 129",
+      "place": "1층",
+      "lat": 37.5424484,
+      "lng": 127.0715716,
+      "geoPrecision": "building",
+      "hours": "연중무휴 24시간 (무인)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 소품샵으로 치이카와 2027 달력 등을 판매합니다(2026-12-11 후기 기준).",
+      "sources": [
+        {
+          "title": "지니유어 블로그 '건대입구 성수 치이카와 토벌 소품샵 이플' (2026-12-11)",
+          "url": "https://m.blog.naver.com/love_thelifeyoulive/224511866295"
+        },
+        {
+          "title": "블로그 '건대 소품샵 이플' ",
+          "url": "https://blog.naver.com/csrsr1/224508580747"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "japdeok-darakbang-sindorim",
+      "name": "잡덕다락방 (신도림)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "신도림 테크노마트 지하1층 무인 소품샵",
+      "lat": 37.5068345,
+      "lng": 126.8902372,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 소품샵의 치이카와 존을 소개한 2026-12 초 후기가 있으며, 주말에는 마스코트류가 일부 품절될 수 있습니다.",
+      "sources": [
+        {
+          "title": "구르미 블로그 '신도림 치이카와 굿즈샵 정리' (2026-12-07)",
+          "url": "https://m.blog.naver.com/bebe01_/224507458986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "jijicomic-market-sindorim",
+      "name": "지지코믹 마켓 (신도림)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 구로구 새말로 97",
+      "place": "신도림 테크노마트 지하1층",
+      "lat": 37.5068345,
+      "lng": 126.8902372,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 쿠지가 많았다는 2026-12 초 후기가 있습니다. 매장 호수는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "구르미 블로그 '신도림 치이카와 굿즈샵 정리' (2026-12-07)",
+          "url": "https://m.blog.naver.com/bebe01_/224507458986"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chuplay-hongdae",
+      "name": "츄플레이",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 월드컵북로2길 93",
+      "place": "201호·301호",
+      "lat": 37.5587671,
+      "lng": 126.9248202,
+      "geoPrecision": "building",
+      "hours": "매일 11:00~20:00 (토·일 21:00까지)",
+      "phone": "0507-1352-2604",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈와 가챠를 판매합니다(2026-12-01 후기 기준).",
+      "sources": [
+        {
+          "title": "요미 블로그 '홍대 소품샵 가챠샵 츄플레이' (2026-12-01)",
+          "url": "https://m.blog.naver.com/charming_095/224499250051"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "cacti-gacha-sinchon",
+      "name": "캑티 가챠샵 (현대백화점 신촌점 유플렉스)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 서대문구 연세로 13",
+      "place": "현대백화점 신촌점 유플렉스 지하 2층",
+      "lat": 37.5565093,
+      "lng": 126.9366967,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 피규어·스탬프·가챠를 판매한다는 2026-12 중순 후기가 있으나 팝업 여부와 기간은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "뚜우K 블로그 '신촌 현대백화점 유플렉스 치이카와 굿즈·가챠' (2026-12-15)",
+          "url": "https://m.blog.naver.com/ttukku2/224515679635"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "koi-store-geondae",
+      "name": "코이상점 건대점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 광진구 능동로13길 9",
+      "place": "지하1층",
+      "lat": 37.5425787,
+      "lng": 127.071167,
+      "geoPrecision": "building",
+      "hours": "24시간",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 PUKU CHURU 스티커 1(8,000원)이 목록에 있으나 입고 시점은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '코이상점 건대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/f2a3526f-bbd2-48b7-8f3b-40467b42fd49"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kyouma-kukjeon",
+      "name": "쿄우마샵 (국제전자센터)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "국제전자센터 2층",
+      "lat": 37.4848446,
+      "lng": 127.0178303,
+      "geoPrecision": "building",
+      "hours": "상가 10:00~20:00 (점포별 상이, 매달 1·3번째 일요일 휴무)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 팝업으로 소개됐으나 층 표기가 2층과 9층으로 엇갈리고 팝업 기간도 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "시아맘 블로그 '국제전자센터 치이카와 굿즈 지도' (2026-11-15)",
+          "url": "https://m.blog.naver.com/sia_mom2025/224477533707"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kuro-store-yongsan",
+      "name": "쿠로상점 용산점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 용산구 한강대로 69",
+      "place": "상가동 지하 1층 B125-1호",
+      "lat": 37.5270405,
+      "lng": 126.9648922,
+      "geoPrecision": "building",
+      "hours": "11:00~20:00 (요일별 상이 가능)",
+      "phone": "0507-1485-1083",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 클리닉 토트백과 치이카와 스시 피규어 키홀더를 취급하며 최근 입고는 2026-12-12경입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '쿠로상점 용산점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/05d3396b-7c69-412e-86d6-a74e2c2f8664"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "tanoshi-hobby-nowon",
+      "name": "타노시하비 노원점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 노원구 상계로 90",
+      "place": "마블러스2 3층",
+      "lat": 37.6562759,
+      "lng": 127.0645755,
+      "geoPrecision": "building",
+      "hours": "매일 13:00 오픈",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 가챠·굿즈를 판매합니다(2026-11-07 후기 기준).",
+      "sources": [
+        {
+          "title": "모래네 블로그 '노원역 타노시 하비에서 치이카와 토벌' (2026-11-07)",
+          "url": "https://m.blog.naver.com/gold_sand24/224468354081"
+        },
+        {
+          "title": "타노시하비 인스타 '치이카와 신상 입고' (2026-10-26)",
+          "url": "https://www.instagram.com/reel/De8lx9STZn6/"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "torimo-hongdae",
+      "name": "토리모상점 홍대점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 양화로18안길 20",
+      "place": "2층 201호",
+      "lat": 37.556753,
+      "lng": 126.9256965,
+      "geoPrecision": "building",
+      "hours": "13:00~20:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 오쵸코(술잔) 3, 마스코트 미러 리본을 취급하며 마지막으로 확인한 입고는 2026-12-03입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '토리모상점 홍대점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/13fe6934-4d35-4e08-9826-2cb9a4655f87"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 12월",
+          "url": "https://www.gachamap.co.kr/store-arrivals"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "skytoy-kukjeon-1-9110",
+      "name": "토이스카이 국전1호점",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 서초구 효령로 304",
+      "place": "9층 9110호",
+      "lat": 37.4847316,
+      "lng": 127.0178038,
+      "geoPrecision": "building",
+      "hours": "10:00~20:00 (요일별 상이 가능)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 누이구루미 BIG, 저금통, 소프비 피규어 4를 취급하며 최근 입고는 2026-11-21경입니다.",
+      "sources": [
+        {
+          "title": "가챠맵 '토이스카이 국전1호점' 매장 페이지",
+          "url": "https://www.gachamap.co.kr/store/f2451d1f-56cc-4da4-a541-33a3a7b9d616"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 11월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-11"
+        },
+        {
+          "title": "가챠맵 매장 입고 소식 10월",
+          "url": "https://www.gachamap.co.kr/store-arrivals/2026-10"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hachi-store-ewha",
+      "name": "하치상점 (이대)",
+      "type": "retailer",
+      "status": "open",
+      "region": "서울",
+      "address": "서울 마포구 대흥로30길 30",
+      "place": "1층",
+      "lat": 37.55633234,
+      "lng": 126.94767708,
+      "geoPrecision": "exact",
+      "hours": "매일 11:30~23:00 (오후 일부 무인 운영, 인스타 안내)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "일본 직수입 정품이라고 안내하며 치이카와 상품이 많다는 2026-10 하순 후기가 있습니다. 평일 오후는 무인으로 운영됩니다.",
+      "sources": [
+        {
+          "title": "하치상점 인스타 (ANA 콜라보 치이카와 입고 안내)",
+          "url": "https://www.instagram.com/p/Df3h_rBMeWY/"
+        },
+        {
+          "title": "블로그 '하치상점, 이대역 귀여운 소품샵' (2026-10-24)",
+          "url": "https://m.blog.naver.com/jinhee9825/224452018670"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gyutori-sangjeom",
+      "name": "규토리상점",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 부산진구 전포대로210번길 3",
+      "place": "지하 1층",
+      "lat": 35.155468,
+      "lng": 129.065684,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "전포동 소품샵으로 치이카와 키링과 우사기 굿즈 후기가 있습니다(2026-11-22 기준).",
+      "sources": [
+        {
+          "title": "블로그 '서면 치이카와 먼작귀 소품샵 규토리상점' (2026-11-22)",
+          "url": "https://blog.naver.com/haping00/224486720140"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dopamine-house-gwangan",
+      "name": "도파민하우스",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 수영구 광안로 17-1",
+      "place": "1층",
+      "lat": 35.15667,
+      "lng": 129.114811,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "광안리 소품샵으로 치이카와 굿즈와 우사기 키링 후기가 있습니다(2026-11-29 기준). 재고는 수시로 바뀝니다.",
+      "sources": [
+        {
+          "title": "블로그 '[부산 광안리 소품샵] 치이카와 토벌하러 다녀온 굿즈샵 2곳 도파민하우스·에뚜알 후기' (2026-11-29)",
+          "url": "https://blog.naver.com/chichi_kang/224491775910"
+        },
+        {
+          "title": "블로그 '광안리 치이카와 소품샵 토벌기 인어섬 데스크탑 가챠' (2026-10-30)",
+          "url": "https://blog.naver.com/vitamincandy/224459571937"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "moonglow-jeonpo",
+      "name": "문글로우",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 부산진구 전포대로186번길 8",
+      "place": "1층 102호",
+      "lat": 35.153037,
+      "lng": 129.066036,
+      "geoPrecision": "exact",
+      "hours": "월·수·목·금·일 13:00~19:00, 토 12:00~20:00, 화 휴무",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "전포동 소품샵으로 치이카와 마스코트·가챠·누이와 지역 한정 굿즈를 판매합니다(2026-12-15~17 후기 기준). 화요일은 휴무입니다.",
+      "sources": [
+        {
+          "title": "블로그 '전포동 치이카와 성지 문글로우 방문후기' (2026-12-15)",
+          "url": "https://blog.naver.com/gar0102/224516771307"
+        },
+        {
+          "title": "블로그 '[문글로우] 부산 서면 전포 치이카와 토벌성지 소품샵 추천' (2026-12-17)",
+          "url": "https://blog.naver.com/rhcodus9810/224519878420"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "miniso-friends-centum-busan",
+      "name": "미니소 부산점 (신세계 센텀시티몰 미니소프렌즈)",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 해운대구 센텀4로 15",
+      "place": "신세계 센텀시티몰 B1",
+      "lat": 35.1699321,
+      "lng": 129.1283247,
+      "geoPrecision": "building",
+      "hours": "10:00~22:00",
+      "phone": "051-745-1383",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "2026-10-28 치이카와 신상·할로윈 시리즈 판매가 시작되었습니다. 재고는 수시로 바뀝니다.",
+      "sources": [
+        {
+          "title": "국제뉴스 (2026-10-28)",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3735145"
+        },
+        {
+          "title": "비건뉴스 '미니소 부산점, 치이카와 한정 굿즈 판매 시작' (2026-10-28)",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=397771"
+        },
+        {
+          "title": "브릿지경제 '신세계百 센텀시티점 미니소 프렌즈 오픈' (2025-10-01)",
+          "url": "https://www.viva100.com/article/20251001501079"
+        },
+        {
+          "title": "미니소 공식 매장 소개",
+          "url": "https://www.minisokorea.co.kr/s-projects-basic"
+        },
+        {
+          "title": "미니소프렌즈 판매점 4곳 정리",
+          "url": "https://zeun-e.tistory.com/53"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sanghyeon-ine",
+      "name": "상현이네",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "부산",
+      "address": "부산 중구 국제시장2길 24",
+      "place": null,
+      "lat": 35.101454,
+      "lng": 129.028539,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "남포동 소품샵 후기(2026-10-28)에서 먼작귀 상품이 많지 않았고 치이카와 장바구니(5천원) 구매만 언급되어 현재 취급은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "블로그 '부산 남포동 치이카와 토벌 코스 소품샵 투어 해전 모모타로 요술공주 상현이네' (2026-10-28)",
+          "url": "https://blog.naver.com/ghwjd3773/224456825262"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "susu-jeonpo",
+      "name": "스스 전포",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 부산진구 전포대로210번길 21",
+      "place": "지하 1층",
+      "lat": 35.15555,
+      "lng": 129.066789,
+      "geoPrecision": "building",
+      "hours": "매일 12:00~19:30",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "전포역 인근 캐릭터 소품샵으로 치이카와 필통·랜덤박스를 진열합니다(2026-12-16 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '전포동 소품샵 스스 전포 l 치이카와·미피·산리오 캐릭터 천국 후기' (2026-12-16)",
+          "url": "https://blog.naver.com/05_01_/224512227071"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "etoile-gwangan",
+      "name": "에뚜알",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 수영구 광안로 27-4",
+      "place": "1층",
+      "lat": 35.156114,
+      "lng": 129.115615,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "광안리 굿즈샵으로 치이카와를 비롯한 캐릭터 상품을 취급합니다(2026-11-29 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '[부산 광안리 소품샵] 치이카와 토벌… 도파민하우스·에뚜알 후기' (2026-11-29)",
+          "url": "https://blog.naver.com/chichi_kang/224491775910"
+        },
+        {
+          "title": "블로그 '광안리 치이카와 소품샵 토벌기 인어섬 데스크탑 가챠' (2026-10-30)",
+          "url": "https://blog.naver.com/vitamincandy/224459571937"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "everything-cute-jeonpo",
+      "name": "에브리띵큐트",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 부산진구 전포대로 234-1",
+      "place": "1층",
+      "lat": 35.157499,
+      "lng": 129.065701,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와·하치와레·우사기·쿠리만쥬 인형과 랜덤 뽑기를 판매합니다(2026-11-07 후기 기준). 월·화요일은 휴무입니다.",
+      "sources": [
+        {
+          "title": "블로그 '서면 전포 소품샵 에브리띵큐트 치이카와 먼작귀 산리오 쿠지' (2026-11-07)",
+          "url": "https://blog.naver.com/cyj9093/224468306577"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "wakuwaku-gwangalli",
+      "name": "와쿠와쿠 광안리점",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 수영구 광안해변로255번길 5",
+      "place": "1·2층",
+      "lat": 35.155365,
+      "lng": 129.121653,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "가챠·소품 매장으로 치이카와 가챠 재고 후기는 2026-10-22가 가장 최근이라 현재 재고는 확인이 필요합니다.",
+      "sources": [
+        {
+          "title": "블로그 '부산 광안리 치이카와 가챠 소품샵 가챠샵 인형 뽑기 재고 현황 | 와쿠와쿠 광안리점' (2026-10-22)",
+          "url": "https://blog.naver.com/dearnorang/224449805036"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yuhaeng-tongsin",
+      "name": "유행통신",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 중구 국제시장2길 12-1",
+      "place": "1층",
+      "lat": 35.100347,
+      "lng": 129.028603,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "국제시장 인근 소품샵으로 먼작귀 볼펜 등 치이카와 굿즈를 진열합니다(2026-11-19 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '유행통신 :: 부산 남포동 소품샵, 먼작귀 치이카와 굿즈 가득한 곳' (2026-11-19)",
+          "url": "https://blog.naver.com/niiinii-/224483743401"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "eunppin-gukjesijang",
+      "name": "은삔",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 중구 중구로 42",
+      "place": "국제시장 3공구",
+      "lat": 35.101539,
+      "lng": 129.028072,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "국제시장의 일본 정품 소품샵으로 하치와레·우사기 등 치이카와 굿즈를 진열합니다(2026-12-16 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '남포동 소품샵 추천 캐릭터 굿즈 치이키와 일본 정품 가득한 국제시장 은삔' (2026-12-16경)",
+          "url": "https://blog.naver.com/jihe960/224518781994"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hanil-goods-seomyeon",
+      "name": "한일굿즈",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 부산진구 중앙대로680번가길 11-7",
+      "place": "2층",
+      "lat": 35.153782,
+      "lng": 129.060418,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "2026-11-21 문을 연 쿠지·피규어 굿즈샵으로 치이카와 인형·피규어·자체 쿠지 코너가 있습니다(2026-12-15 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '서면쿠지 종류 많은 맛집 신상 피규어 굿즈샵 한일굿즈' (2026-12-15)",
+          "url": "https://blog.naver.com/xanxnii/224517305209"
+        },
+        {
+          "title": "블로그 '부산 서면 한일굿즈 | 쿠지부터 피규어까지' (2026-12-15)",
+          "url": "https://blog.naver.com/ekdl6398/224517372382"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "haengji-village",
+      "name": "행지빌리지",
+      "type": "retailer",
+      "status": "open",
+      "region": "부산",
+      "address": "부산 부산진구 전포대로223번길 15",
+      "place": "B동 1층 111호",
+      "lat": 35.156188,
+      "lng": 129.064383,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와·하치와레·우사기 인형·키링·파츠와 2027 캘린더가 있으며 대부분 정품이라는 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "블로그 '부산 전포동 소품샵 행지빌리지 | 치이카와 먼작귀 굿즈 가득한 서면 소품샵!' (2026-11-24)",
+          "url": "https://blog.naver.com/jiiwo_n/224490475468"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kkongju-goods-daegu",
+      "name": "꽁주굿즈",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 경상감영길 135",
+      "place": "2층",
+      "lat": 35.87231,
+      "lng": 128.594832,
+      "geoPrecision": "building",
+      "hours": "매일 14:00~20:00(2026-10 후기 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈를 소개한 후기는 2026-10-18이 가장 최근입니다. 방문 전 영업 여부를 확인해 주세요.",
+      "sources": [
+        {
+          "title": "블로그 '대구 치이카와 굿즈 토벌하기 (동성로 원피규어, 꽁주점빵 등)' (2026-10-18)",
+          "url": "https://blog.naver.com/id_huieun/224445330799"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kkongju-jeombbang-daegu",
+      "name": "꽁주점빵",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 경상감영길 39",
+      "place": "1층",
+      "lat": 35.871445,
+      "lng": 128.589557,
+      "geoPrecision": "building",
+      "hours": "토·일 13:00~19:00, 월~금 정기 휴무(2026-10 후기 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 피규어가 소량 입고됐다는 후기가 있습니다(2026-11-18 기준). 주말 위주로 운영합니다.",
+      "sources": [
+        {
+          "title": "블로그 '대구 치이카와 굿즈 토벌하기 (동성로 원피규어, 꽁주점빵 등)' (2026-10-18)",
+          "url": "https://blog.naver.com/id_huieun/224445330799"
+        },
+        {
+          "title": "블로그 '대구 치이카와 토벌 소품샵 5곳 다녀온 솔직 후기' (2026-11-18)",
+          "url": "https://blog.naver.com/sstg39/224482030816"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dakihabara-daegu",
+      "name": "대키하바라",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로6길 61",
+      "place": "3층",
+      "lat": 35.868765,
+      "lng": 128.598736,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "입구 플리마켓의 치이카와 굿즈와 매장 안 치이카와 파우치·우사기 상품이 있다는 2026-11-09 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "블로그 '[대구 동성로] 치이카와(먼작귀) 굿즈 파는 곳 특징 | Best 4' (2026-11-09)",
+          "url": "https://blog.naver.com/dusrud156/224470836131"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "deokhu-seongji-daegu",
+      "name": "덕후의성지",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로1길 50",
+      "place": "지하 1층",
+      "lat": 35.865816,
+      "lng": 128.59603,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "지하 매장에 다양한 시리즈의 치이카와 인형이 있다는 2026-11-09 후기가 있습니다. 수요일은 휴무입니다.",
+      "sources": [
+        {
+          "title": "블로그 '[대구 동성로] 치이카와(먼작귀) 굿즈 파는 곳 특징 | Best 4' (2026-11-09)",
+          "url": "https://blog.naver.com/dusrud156/224470836131"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "meraki-daegu",
+      "name": "메라키",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 경상감영1길 47",
+      "place": "지하층",
+      "lat": 35.87314,
+      "lng": 128.592773,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "레트로·빈티지 토이 소품샵으로 치이카와 마스코트와 단종 상품이 많다는 2026-12-05 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "블로그 '대구 소품샵 메라키 치이카와성지 레트로 빈티지토이 보물창고' (2026-12-05)",
+          "url": "https://blog.naver.com/doldao/224505011612"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "bitna-daegu",
+      "name": "빛나(소품샵 카페)",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 달서구 구마로12길 43",
+      "place": "상가 101호",
+      "lat": 35.835085,
+      "lng": 128.533978,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "소품샵 카페로 치이카와 존이 있습니다(2026-11-06 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '[대구] 치이카와 소품샵 카페 빛나' (2026-11-06)",
+          "url": "https://blog.naver.com/sospi1471/224467781225"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sosom-daegu",
+      "name": "소솜",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로1길 29-9",
+      "place": null,
+      "lat": 35.867088,
+      "lng": 128.59516,
+      "geoPrecision": "exact",
+      "hours": "12:00~21:00(2026-10 후기 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "동성로 소품샵으로 치이카와 굿즈 취급 후기가 여럿 있습니다(2026-11-09 기준).",
+      "sources": [
+        {
+          "title": "블로그 '[대구 동성로] 치이카와(먼작귀) 굿즈 파는 곳 특징 | Best 4' (2026-11-09)",
+          "url": "https://blog.naver.com/dusrud156/224470836131"
+        },
+        {
+          "title": "블로그 '대구 치이카와 굿즈 토벌하기 (동성로 원피규어, 꽁주점빵 등)' (2026-10-18)",
+          "url": "https://blog.naver.com/id_huieun/224445330799"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "wooil-toy-daegu",
+      "name": "우일완구사",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 북구 칠성시장로7길 25",
+      "place": null,
+      "lat": 35.875741,
+      "lng": 128.602704,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "칠성시장 완구점으로 치이카와 키링 구매 후기가 있으며(2026-11) 치이카와 취급은 일부 품목입니다.",
+      "sources": [
+        {
+          "title": "블로그 '칠성시장 우일완구사에서 먼작귀 모몽가 구매 성공!!' (2026-12-17)",
+          "url": "https://blog.naver.com/tnwls9262/224519695884"
+        },
+        {
+          "title": "블로그 '대구 칠성시장 우일완구 솔직후기! … 먼작귀 득템 토벌' (2026-11-07)",
+          "url": "https://blog.naver.com/kkameo11/224468267219"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "onefigure-dongseongro-1",
+      "name": "원피규어 동성로 1호점",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로 8-1",
+      "place": "지하 1층",
+      "lat": 35.867641,
+      "lng": 128.594542,
+      "geoPrecision": "building",
+      "hours": "매일 11:00~20:30(2026-10 후기 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "피규어·굿즈 체인점으로 인형 키링 등 치이카와 굿즈 후기는 2026-10-18이 가장 최근입니다.",
+      "sources": [
+        {
+          "title": "블로그 '대구 치이카와 굿즈 토벌하기 (동성로 원피규어, 꽁주점빵 등)' (2026-10-18)",
+          "url": "https://blog.naver.com/id_huieun/224445330799"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "its-dongseongro",
+      "name": "잇츠",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로5길 11",
+      "place": "2층",
+      "lat": 35.867967,
+      "lng": 128.595251,
+      "geoPrecision": "building",
+      "hours": "매일 13:00~20:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 메모지 등 굿즈를 판매합니다(2026-11-23 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대구 동성로 소품샵｜잇츠 치이카와·산리오·몬치치·행운 거북이' (2026-11-23)",
+          "url": "https://blog.naver.com/smile_s2-/224488883084"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kujiflex-daegu",
+      "name": "쿠지플렉스",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로5길 44",
+      "place": "3층",
+      "lat": 35.867473,
+      "lng": 128.59688,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "쿠지·피규어 전문점으로 치이카와 인형·굿즈와 자체 쿠지 후기가 있습니다(2026-12-04 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대구쿠지, 동성로에도 있다? … 쿠지플렉스 … 치이카와도 가득!!' (2026-12-04)",
+          "url": "https://blog.naver.com/hw_0510/224503847977"
+        },
+        {
+          "title": "블로그 '대구 동성로 오타쿠의 성지 대형 쿠지샵 쿠지플렉스 치이카와 인형, 굿즈 많은곳' (2026-11-15)",
+          "url": "https://blog.naver.com/mas3511/224477956724"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "paper-dongseongro",
+      "name": "페이퍼",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로3길 39",
+      "place": "1층",
+      "lat": 35.867171,
+      "lng": 128.597538,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "우사기 수건·파일·동전지갑·이어폰 케이스를 판매합니다(2026-11-09 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '[대구 동성로] 치이카와(먼작귀) 굿즈 파는 곳 특징 | Best 4' (2026-11-09)",
+          "url": "https://blog.naver.com/dusrud156/224470836131"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "figure-playground-daegu",
+      "name": "피규어놀이터",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 동성로5길 46",
+      "place": "3층",
+      "lat": 35.86742,
+      "lng": 128.597074,
+      "geoPrecision": "building",
+      "hours": "12:00~21:00, 월요일 휴무(2026-10 후기 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 문구류와 굿즈 재고가 많았고 자체 쿠지도 진행했다는 후기가 있습니다(2026-11-18 기준). 월요일은 휴무입니다.",
+      "sources": [
+        {
+          "title": "블로그 '대구 동성로 굿즈샵 피규어놀이터 먼작귀 자체 쿠지 오픈런 후기' (2026-10-22)",
+          "url": "https://blog.naver.com/hyeridiary/224449972482"
+        },
+        {
+          "title": "블로그 '대구 치이카와 토벌 소품샵 5곳 다녀온 솔직 후기' (2026-11-18)",
+          "url": "https://blog.naver.com/sstg39/224482030816"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hibikoko-daegu",
+      "name": "히비코코",
+      "type": "retailer",
+      "status": "open",
+      "region": "대구",
+      "address": "대구 중구 태평로 206",
+      "place": "지하 1층",
+      "lat": 35.87382,
+      "lng": 128.600059,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 입고 소식을 올리는 소품샵입니다(매장 블로그 2026-12-14).",
+      "sources": [
+        {
+          "title": "블로그 '대구치이카와 대구먼작귀 굿즈 입고 소식 모음' (2026-12-14)",
+          "url": "https://blog.naver.com/hibikoko/224515736543"
+        },
+        {
+          "title": "블로그 '더현대 대구 치이카와 팝업 3곳 및 대구 먼작귀 치이카와 소품샵 히비코코 후기' (2026-11-26)",
+          "url": "https://blog.naver.com/i9930820/224493172122"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "lucky-ground-bupyeong",
+      "name": "럭키그라운드",
+      "type": "retailer",
+      "status": "open",
+      "region": "인천",
+      "address": "인천 부평구 부평대로38번길 31",
+      "place": "지하 1층",
+      "lat": 37.495011,
+      "lng": 126.724645,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "가챠에 치이카와 마스코트 인형·클립 누이·파우치가 꽤 있다는 후기가 있으나(2026-11-25) 종류는 많지 않고 가격이 높다는 평도 있습니다.",
+      "sources": [
+        {
+          "title": "블로그 '인천 부평 소품샵 투어 추천 코스! 치이카와 토벌 총정리' (2026-11-25)",
+          "url": "https://blog.naver.com/doldao/224491019972"
+        },
+        {
+          "title": "블로그 '인천 부평 치이카와 소품샵, 쿠지, 가챠샵 6곳 추천' (2026-11-19)",
+          "url": "https://blog.naver.com/doremi2358/224483088017"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "orange-village-bupyeong",
+      "name": "오렌지빌리지 1호점",
+      "type": "retailer",
+      "status": "open",
+      "region": "인천",
+      "address": "인천 부평구 부평대로38번길 20",
+      "place": "1층",
+      "lat": 37.494809,
+      "lng": 126.724082,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 마스코트를 매주 입고하고 치이카와 존을 운영합니다(2026-11-19 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '인천 부평 치이카와 소품샵, 쿠지, 가챠샵 6곳 추천' (2026-11-19)",
+          "url": "https://blog.naver.com/doremi2358/224483088017"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "wakuwaku-seochang",
+      "name": "와쿠와쿠 (서창동)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "인천",
+      "address": "인천 남동구 서창남순환로 223",
+      "place": "에이동 137호",
+      "lat": 37.424795,
+      "lng": 126.749057,
+      "geoPrecision": "building",
+      "hours": "매일 08:00~24:00(무인 잡화점, 후기 기준)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 잡화점으로 치이카와 관련 제품이 많다는 2026-11-17 후기가 있으나 정품 여부는 확인되지 않아 비공식 상품이 섞여 있을 수 있음.",
+      "sources": [
+        {
+          "title": "블로그 '인천 서창동 소품샵 와쿠와쿠, 치이카와·키티·행운의 거북이 파츠 후기' (2026-11-17)",
+          "url": "https://blog.naver.com/r_algorithm/224479542904"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "uniland-bupyeong",
+      "name": "유니랜드",
+      "type": "retailer",
+      "status": "open",
+      "region": "인천",
+      "address": "인천 부평구 부평문화로79번길 5",
+      "place": "1층",
+      "lat": 37.494412,
+      "lng": 126.724928,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 존에 그릇·소주잔 등을 진열합니다(2026-11-19 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '인천 부평 치이카와 소품샵, 쿠지, 가챠샵 6곳 추천' (2026-11-19)",
+          "url": "https://blog.naver.com/doremi2358/224483088017"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hanguk-deokhu-bupyeong",
+      "name": "한국덕후",
+      "type": "retailer",
+      "status": "open",
+      "region": "인천",
+      "address": "인천 부평구 부평문화로80번길 16",
+      "place": "1층 1022호",
+      "lat": 37.493623,
+      "lng": 126.724584,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 전용 매대에 치이카와·하치와레·모몽가·랏코·쿠리만쥬 재고가 있었습니다(2026-11-25 방문 후기).",
+      "sources": [
+        {
+          "title": "블로그 '인천 부평 소품샵 한국덕후 치이카와 굿즈 미니소 롭이어 우사기 토벌 성지 추천' (2026-11-27)",
+          "url": "https://blog.naver.com/kkowoo17/224494504941"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "haedal-goods-guwol",
+      "name": "해달굿즈샵",
+      "type": "retailer",
+      "status": "open",
+      "region": "인천",
+      "address": "인천 남동구 용천로 22",
+      "place": "201호",
+      "lat": 37.451504,
+      "lng": 126.714448,
+      "geoPrecision": "building",
+      "hours": "화~금 12:00~20:00, 토·일 11:00~20:00, 월 휴무",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 스퀴시 가챠(6,500원)를 판매하며 가장 최근 확인은 2026-10-29라 현재 재고는 방문 전 확인이 필요합니다.",
+      "sources": [
+        {
+          "title": "블로그 '인천 구월동 소품샵｜치이카와·산리오부터 애니 굿즈까지' (2026-10-29)",
+          "url": "https://blog.naver.com/cherriring/224458209218"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sm-office-songjeong",
+      "name": "SM오피스 송정",
+      "type": "retailer",
+      "status": "open",
+      "region": "광주",
+      "address": "광주 광산구 송도로226번길 5",
+      "place": "3층 건물 중 1·2층",
+      "lat": 35.133644,
+      "lng": 126.797019,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 용품이 1·2층에 있는 문구·소품 매장입니다(2026-12-08 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '광주 송정 sm오피스 먼작귀 치이카와 인형 굿즈 소품샵 토벌 후기' (2026-12-08)",
+          "url": "https://blog.naver.com/als2556/224508194120"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "soprety-gwangju",
+      "name": "소프리티(아이뻐라)",
+      "type": "retailer",
+      "status": "open",
+      "region": "광주",
+      "address": "광주 동구 제봉로110번길 9",
+      "place": "1층",
+      "lat": 35.14873,
+      "lng": 126.922763,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "2026-12 새로 문을 연 소품샵으로 정품 치이카와가 가득 입고됐다는 후기가 있습니다(2026-12-11).",
+      "sources": [
+        {
+          "title": "블로그 '신상 동명동 소품샵 데이트코스 광주 몬치치 치이카와 다 모인 소프리티 오픈' (2026-12-11)",
+          "url": "https://blog.naver.com/velysu12345/224511960989"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yogojogo-gwangju",
+      "name": "요고조고상점",
+      "type": "retailer",
+      "status": "open",
+      "region": "광주",
+      "address": "광주 동구 장동로 41",
+      "place": "2층",
+      "lat": 35.147622,
+      "lng": 126.926248,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈가 많다는 후기는 2026-09-14가 가장 최근이라 현재 취급은 방문 전 확인을 권합니다.",
+      "sources": [
+        {
+          "title": "블로그 '광주 동명동 신상 소품샵 요고조고상점 | 치이카와 천국 광주굿즈샵' (2026-09-14)",
+          "url": "https://blog.naver.com/chjtina/224410608951"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "jaejae-bird-gwangju",
+      "name": "재재버드",
+      "type": "retailer",
+      "status": "open",
+      "region": "광주",
+      "address": "광주 동구 동계천로 165-6",
+      "place": "1층",
+      "lat": 35.149472,
+      "lng": 126.927504,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "동명동 잡화점으로 치이카와 굿즈를 취급합니다(2026-11-17 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '광주 동명동 소품샵 치이카와가 있는 잡화점 재재버드' (2026-11-17)",
+          "url": "https://blog.naver.com/0685236/224480300160"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kkukku-daejeon",
+      "name": "꾸꾸",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 중구 중앙로164번길 21-10",
+      "place": "102호",
+      "lat": 36.32848,
+      "lng": 127.428727,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 골판지 시계 가챠가 일부 남아 있고 인형·굿즈도 소량 있다는 후기가 있습니다(2026-12-03).",
+      "sources": [
+        {
+          "title": "블로그 '대전 치이카와 굿즈샵 총정리｜은행동 소품샵 12곳' (2026-12-03)",
+          "url": "https://blog.naver.com/nowey66/224502578736"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mongchouchou-daejeon",
+      "name": "몽슈슈",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 중구 대종로480번길 50",
+      "place": null,
+      "lat": 36.328193,
+      "lng": 127.429172,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 우사기 키링 구매 후기가 있습니다(2026-12-03 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대전 치이카와 굿즈샵 총정리｜은행동 소품샵 12곳' (2026-12-03)",
+          "url": "https://blog.naver.com/nowey66/224502578736"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "miniso-daejeon",
+      "name": "미니소 대전점",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 유성구 엑스포로 1",
+      "place": "대전신세계 Art&Science 7층",
+      "lat": 36.375182,
+      "lng": 127.381765,
+      "geoPrecision": "building",
+      "hours": "10:00~22:00",
+      "phone": "042-607-8723",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "대전신세계 Art&Science 7층의 치이카와 굿즈존으로, 2026-10-26부터 판매했습니다. 재입고와 품절이 반복되어 평일 오후에는 품절인 경우가 많습니다.",
+      "sources": [
+        {
+          "title": "미니소 공식 매장 소개",
+          "url": "https://www.minisokorea.co.kr/s-projects-basic"
+        },
+        {
+          "title": "길잡이 - 대전 미니소 치이카와 판매 시작",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1189191"
+        },
+        {
+          "title": "미니소프렌즈 판매점 4곳 정리",
+          "url": "https://zeun-e.tistory.com/53"
+        },
+        {
+          "title": "블로그 '대전 신세계 미니소ㅣ치이카와 굿즈+재입고 현황(12.15 방문)' (2026-12-15)",
+          "url": "https://blog.naver.com/strawberry_like/224517362218"
+        },
+        {
+          "title": "블로그 '대전 신세계 미니소 치이카와 굿즈 후기, 7층에 귀여운 게 한가득' (2026-12-07)",
+          "url": "https://blog.naver.com/love_romi/224506597631"
+        },
+        {
+          "title": "블로그 '치이카와 굿즈 파는 곳 국내 매장 총정리' (검색 결과 요약문에 홍대·부산·대전·청량리점 언급, 본문 미열람)",
+          "url": "https://blog.naver.com/tiptripjink/224510438751"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "animore-bongmyeong",
+      "name": "애니모아 봉명점",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 유성구 대학로 61",
+      "place": "1층 103호",
+      "lat": 36.359241,
+      "lng": 127.343066,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": "0507-1367-4692",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 굿즈를 취급하며 오픈 이벤트 후기가 있습니다(2026-11-17 기준).",
+      "sources": [
+        {
+          "title": "블로그 '[대전 봉명동] 봉명동에도 먼작귀 굿즈가? | 애니모아 먼작귀 종류 정리, 오픈 이벤트' (2026-11-17)",
+          "url": "https://blog.naver.com/betweenscenes/224481011813"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "awesome-unit-daejeon",
+      "name": "어썸유닛",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 중구 중앙로170번길 24",
+      "place": "1층",
+      "lat": 36.328532,
+      "lng": 127.428886,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈를 취급한다는 대전 후기가 있습니다(2026-12-03 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대전 치이카와 굿즈샵 총정리｜은행동 소품샵 12곳' (2026-12-03)",
+          "url": "https://blog.naver.com/nowey66/224502578736"
+        },
+        {
+          "title": "블로그 '대전 치이카와 소품샵 투어 토벌 성지 내돈내산 솔직 후기' (2026-11-20)",
+          "url": "https://blog.naver.com/ju0925_/224484130320"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "onefigure-daejeon",
+      "name": "원피규어 대전점",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 중구 중앙로170번길 28",
+      "place": "2층",
+      "lat": 36.32839,
+      "lng": 127.429028,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈가 한곳에 모여 있다는 후기가 있습니다(2026-12-03 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대전 치이카와 굿즈샵 총정리｜은행동 소품샵 12곳' (2026-12-03)",
+          "url": "https://blog.naver.com/nowey66/224502578736"
+        },
+        {
+          "title": "블로그 '대전 치이카와 소품샵 투어 토벌 성지' (2026-11-20)",
+          "url": "https://blog.naver.com/ju0925_/224484130320"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "jiil-sangjeom-daejeon",
+      "name": "지일상점(지일가챠)",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 중구 중앙로156번길 40",
+      "place": "3층",
+      "lat": 36.327367,
+      "lng": 127.427639,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 가챠·피규어 랜덤박스·퍼레이드 클립 인형·배지·마그넷이 있다는 후기가 있습니다(2026-12-03).",
+      "sources": [
+        {
+          "title": "블로그 '대전 치이카와 굿즈샵 총정리｜은행동 소품샵 12곳' (2026-12-03)",
+          "url": "https://blog.naver.com/nowey66/224502578736"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "chibishop-daejeon",
+      "name": "치비샵",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 동구 대전로 809-1",
+      "place": "2층",
+      "lat": 36.33172,
+      "lng": 127.432158,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "입구에 치이카와 인형 크리스마스 트리가 있고 치이카와 제품이 많으며 정품만 취급한다고 안내합니다(2026-12-03 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대전 치이카와 굿즈샵 총정리｜은행동 소품샵 12곳 직접 돌아본 후기' (2026-12-03)",
+          "url": "https://blog.naver.com/nowey66/224502578736"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kirikiri-daejeon",
+      "name": "키리키리 소품샵",
+      "type": "retailer",
+      "status": "open",
+      "region": "대전",
+      "address": "대전 중구 목척8길 11",
+      "place": "2층 201호",
+      "lat": 36.32972,
+      "lng": 127.427773,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 마스코트와 랜덤 마그넷이 많다는 후기가 있습니다(2026-12-03 기준).",
+      "sources": [
+        {
+          "title": "블로그 '대전 먼작귀 굿즈 토벌 [키리키리 소품샵] 은행동 성심당 근처 치이카와 마스코트 천국' (2026-11-24)",
+          "url": "https://blog.naver.com/chaerinjubilee/224490090947"
+        },
+        {
+          "title": "블로그 '대전 은행동 치이카와 소품샵 토벌 스팟 … 키리키리 소품샵' (2026-11-26)",
+          "url": "https://blog.naver.com/wldufma_/224493350985"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gachawhale-samsan",
+      "name": "가챠웨일 삼산점",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "울산",
+      "address": "울산 남구 삼산중로48번길 13",
+      "place": "1층 102호",
+      "lat": 35.5383,
+      "lng": 129.337477,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 가챠가 모두 소진되어 재입고 예정이라는 2026-11-13 후기만 있어 취급 여부는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "블로그 '[울산] 울산 치이카와 토벌에 나서다 — 가챠 웨일' (2026-11-13)",
+          "url": "https://blog.naver.com/yooroc/224476237892"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "blessing-hyundai-ulsan",
+      "name": "블레싱 (현대백화점 울산점)",
+      "type": "retailer",
+      "status": "open",
+      "region": "울산",
+      "address": "울산 남구 삼산로 261",
+      "place": "현대백화점 울산점 6층",
+      "lat": 35.53957,
+      "lng": 129.335811,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "현대백화점 울산점 안 소품 매장으로 치이카와·하치와레·우사기 굿즈가 있으나 재고가 많이 빠진 상태였습니다(2026-11-16 후기).",
+      "sources": [
+        {
+          "title": "블로그 '울산 삼산 현대백화점 소품샵 블레싱, 먼작귀 치이카와 토벌 후기' (2026-11-16)",
+          "url": "https://blog.naver.com/song38271/224479272624"
+        },
+        {
+          "title": "블로그 '[울산] 울산 치이카와 토벌에 나서다' (2026-11-13)",
+          "url": "https://blog.naver.com/yooroc/224476237892"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "annyeong-soso-ulsan",
+      "name": "안녕소소",
+      "type": "retailer",
+      "status": "open",
+      "region": "울산",
+      "address": "울산 중구 신기9길 53",
+      "place": "1층",
+      "lat": 35.55036,
+      "lng": 129.296188,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 매장으로 치이카와·산리오 굿즈와 2027 치이카와 탁상 달력이 있습니다(2026-11-27 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '울산 소품샵 안녕소소｜태화강 가챠샵, 치이카와·산리오 굿즈 천국' (2026-11-27)",
+          "url": "https://blog.naver.com/momentnote052/224495153132"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "oneday-haru-ulsan",
+      "name": "원데이하루",
+      "type": "retailer",
+      "status": "open",
+      "region": "울산",
+      "address": "울산 중구 신기9길 27",
+      "place": "1층",
+      "lat": 35.551007,
+      "lng": 129.294394,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "울산에서 먼작귀 키링·굿즈가 가장 많다는 평이 있으나 대부분 품절이었고 재고는 인스타그램으로 안내합니다(2026-11-13). 월·화요일은 휴무입니다.",
+      "sources": [
+        {
+          "title": "블로그 '[울산] 울산 치이카와 토벌에 나서다 — 원데이하루·블레싱·가챠 웨일' (2026-11-13)",
+          "url": "https://blog.naver.com/yooroc/224476237892"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "munguzam-dodam-sejong",
+      "name": "문구잼 도담점",
+      "type": "retailer",
+      "status": "open",
+      "region": "세종",
+      "address": "세종특별자치시 보듬4로 9",
+      "place": "제카림애비뉴 1동 제1에프-12호",
+      "lat": 36.513113,
+      "lng": 127.260704,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인문구점으로 먼작귀 굿즈가 늘었다는 후기는 2026-10-21이 가장 최근입니다.",
+      "sources": [
+        {
+          "title": "블로그 '세종시 치이카와 굿즈 토벌 ♥ 도담동 무인문구점 문구잼' (2026-10-21)",
+          "url": "https://blog.naver.com/90002_/224448799587"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mikkang-sejong",
+      "name": "미깡상점",
+      "type": "retailer",
+      "status": "open",
+      "region": "세종",
+      "address": "세종특별자치시 새롬중앙1로 13",
+      "place": "상가1동 1층 116호",
+      "lat": 36.483774,
+      "lng": 127.249278,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와·하치와레·모몽가·우사기 등 먼작귀 굿즈를 취급합니다(2026-11-29 후기 기준).",
+      "sources": [
+        {
+          "title": "블로그 '세종 가볼만한곳 미깡상점 세종 치이카와 소품샵 내돈내산 후기' (2026-11-29)",
+          "url": "https://blog.naver.com/badaggaebi/224497047196"
+        },
+        {
+          "title": "블로그 '세종 치이카와 소품샵 추천｜먼작귀 굿즈 파는 곳 4곳 투어' (2026-10-21)",
+          "url": "https://blog.naver.com/gaeunnni_/224446364595"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sayhi-studio-sejong",
+      "name": "세이하이스튜디오",
+      "type": "retailer",
+      "status": "open",
+      "region": "세종",
+      "address": "세종특별자치시 나성북로 9",
+      "place": "메가타워1 601호",
+      "lat": 36.489648,
+      "lng": 127.25785,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 클리어카드·아크릴홀더 등 신상 입고를 안내했습니다(매장 블로그 2026-11-05).",
+      "sources": [
+        {
+          "title": "매장 블로그 '[세종시 소품샵 세이하이] 이번 주 신상 모음.zip (치이카와 …)' (2026-11-05)",
+          "url": "https://blog.naver.com/sayhi_studio/224465884028"
+        },
+        {
+          "title": "블로그 '세이하이스튜디오/나성동 소품샵, 산리오, 포켓몬, 치이카와, 탱글 등' (2026-12-11)",
+          "url": "https://blog.naver.com/ro_love1026/224512283141"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "90jigu-haenggung",
+      "name": "90지구 (행궁동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 수원시 팔달구 화서문로75번길 18",
+      "place": "1층",
+      "lat": 37.2867311,
+      "lng": 127.0169222,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 띠부씰과 2027 달력이 있다는 2026-12 중순 후기가 있으나 구체적인 상품은 충분히 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '수원 행리단길 치이카와 맛집 『90지구』' (2026-12-04)",
+          "url": "https://blog.naver.com/shinkyoungup/224504416486"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gacha-hobby-moran",
+      "name": "가챠샵 하비 (모란)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 성남시 중원구 광명로16번길 4",
+      "place": "2층",
+      "lat": 37.4328966,
+      "lng": 127.13086,
+      "geoPrecision": "exact",
+      "hours": "24시간 무인",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "24시간 무인 가챠샵으로 치이카와 응원봉·코인 실린더 가챠와 카드를 판매합니다(2026-12-10 방문 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '성남 모란역 가볼만한곳 / 24시간 소품샵 가챠샵 하비' (2026-12-05)",
+          "url": "https://blog.naver.com/zziyuland/224505349033"
+        },
+        {
+          "title": "네이버 블로그 '모란역 24시 가챠샵_치이카와 응원봉 가챠… 26.12.10 방문 후기'",
+          "url": "https://blog.naver.com/masabae93/224519391946"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gambare-store-hwajeong",
+      "name": "간바레스토어 (화정)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 고양시 덕양구 화중로130번길 5-32",
+      "place": "지하 1층",
+      "lat": 37.6388044,
+      "lng": 126.8336886,
+      "geoPrecision": "exact",
+      "hours": "평일 15:00~21:00, 주말 12:00~22:00, 화요일 휴무",
+      "phone": "0507-1354-1992",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 굿즈·피규어·쿠지를 취급한다고 안내합니다(2026-10-27). 구체적인 치이카와 상품은 충분히 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '화정 피규어샵 간바레스토어 먼작귀 치이카와 피규어부터 쿠지까지' (2026-10-27)",
+          "url": "https://blog.naver.com/monnani58/224455395324"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "giggled-jenny-haenggung",
+      "name": "기글드제니 (행궁동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 수원시 팔달구 화서문로 47-1",
+      "place": null,
+      "lat": 37.285525,
+      "lng": 127.0132795,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈·키링·빈티지 스티커와 우산 피규어 랜덤깡이 있습니다(2026-12-05 후기). 휴무는 인스타그램에서 확인해 주세요.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '치이카와 토벌하기 좋은 행궁동 소품샵 투어 5곳' (2026-12-05)",
+          "url": "https://blog.naver.com/yujeong_6689/224504829525"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nekomori-haenggung",
+      "name": "네코모리샵 (행궁동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 수원시 팔달구 화서문로46번길 4",
+      "place": "4층 단독 건물, 1층 굿즈·가챠",
+      "lat": 37.2850827,
+      "lng": 127.0128656,
+      "geoPrecision": "exact",
+      "hours": "매일 11:00~22:00",
+      "phone": "0507-1465-6543",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "1층 굿즈·가챠·쿠지 매장으로 행궁동에서 치이카와 가챠 굿즈가 가장 많다는 후기가 있습니다(2026-12-07).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '수원 행궁동 소품샵 네코모리샵 치이카와 굿즈 가챠 토벌' (2026-12-07)",
+          "url": "https://blog.naver.com/loveeve_/224507644622"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "daruga-uijeongbu",
+      "name": "다루가챠 (의정부 민락)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 의정부시 오목로205번길 21",
+      "place": "골든프라자 3차 1층 117호",
+      "lat": 37.7449813,
+      "lng": 127.0973748,
+      "geoPrecision": "exact",
+      "hours": "24시간 무인, 연중무휴",
+      "phone": "0507-1313-7008",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "24시간 무인 가챠샵으로 치이카와 밴드·볼펜·2027 달력과 소프비 피규어·스티커북이 진열됐다는 2026-12-14 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '의정부 민락동 다루가챠, 24시간 가챠샵 구경 후기' (2026-12-14)",
+          "url": "https://blog.naver.com/oz_777/224507172433"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "mongleland-ilsan",
+      "name": "몽글랜드 (일산 호수공원)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "경기",
+      "address": "경기 고양시 일산서구 주엽로 80",
+      "place": "1층 C동 138호",
+      "lat": 37.6660627,
+      "lng": 126.7564358,
+      "geoPrecision": "exact",
+      "hours": "연중무휴(무인)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 소품샵으로 치이카와·산리오 상품이 있다는 일반 소개(2026-09-17)뿐이어서 치이카와 취급은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '일산 호수공원 가로수길 소품샵 몽글랜드' (2026-09-17)",
+          "url": "https://blog.naver.com/immagerit/224414365514"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "butter-starfield-goyang",
+      "name": "버터 스타필드 고양점",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 고양시 덕양구 고양대로 1955",
+      "place": "스타필드 고양",
+      "lat": 37.6470787,
+      "lng": 126.8954298,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "스타필드 고양 안 매장으로 치이카와 엽서·편지지·스티커·카드지갑 등 문구류 위주입니다(2026-09-24 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '고양 스타필드 소품샵 버터｜치이카와 농담곰 굿즈부터' (2026-09-24)",
+          "url": "https://blog.naver.com/immagerit/224421934502"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "brother-goods-beomgye",
+      "name": "브라더굿즈 범계",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 안양시 동안구 평촌대로223번길 36",
+      "place": "지하 1층 B04호",
+      "lat": 37.3910154,
+      "lng": 126.9536563,
+      "geoPrecision": "building",
+      "hours": "매일 12:00~22:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "가챠샵으로 치이카와 가챠 4종·인형·미니 피규어를 판매하고 쿠지도 운영합니다(2026-11-24 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '안양 범계 놀거리 브라더굿즈 치이카와 애니 굿즈까지' (2026-11-24)",
+          "url": "https://blog.naver.com/rrooo_/224489515955"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "pyorori-haenggung",
+      "name": "뾰로리잡화점 (행궁동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 수원시 팔달구 화서문로 61",
+      "place": "1층",
+      "lat": 37.2857348,
+      "lng": 127.0146711,
+      "geoPrecision": "exact",
+      "hours": "주말 12:00~19:00, 평일 13:00~19:00 (변동 가능, 휴무는 인스타 공지)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 정품 인형 종류가 행궁동에서 가장 많다는 후기가 있습니다(2026-12-12). 휴무는 인스타그램 공지를 확인해 주세요.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '수원 행궁동 치이카와 토벌｜뾰로리잡화점' (2026-12-12)",
+          "url": "https://blog.naver.com/art_zzim/224513853682"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "akihabara-bucheon",
+      "name": "아키하바라 in 부천",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 부천시 원미구 부일로460번길 12",
+      "place": "휘닉스빌딩 4층",
+      "lat": 37.485596,
+      "lng": 126.7809989,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "피규어·굿즈샵으로 치이카와 굿즈 현황을 소개한 후기가 여럿 있습니다(2026-11-02 기준).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '부천 치이카와 많은 굿즈샵 추천 아키하바라 부천점' (2026-11-02)",
+          "url": "https://blog.naver.com/dining-_-/224462459142"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-bucheon-station",
+      "name": "아트박스 부천역점",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 부천시 원미구 부천로 7",
+      "place": null,
+      "lat": 37.4851837,
+      "lng": 126.782176,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 코너에서 스티커·키링·페이스 피규어·접시·파우치를 판매합니다(2026-12-06 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '부천역 아트박스 치이카와 굿즈 천국!' (2026-12-06)",
+          "url": "https://blog.naver.com/qkrgusdkek4/224506485146"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "omiljomil-gumgok",
+      "name": "오밀조밀잡화점 (금곡동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 수원시 권선구 금곡로 5-30",
+      "place": "1층",
+      "lat": 37.2692982,
+      "lng": 126.9382841,
+      "geoPrecision": "exact",
+      "hours": "월~금 11:00~18:00(휴게 12:00~13:00), 토·일 12:00~19:00",
+      "phone": "0507-1406-2067",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·키링·가방·파우치·스티커·시계와 입구 치이카와 쿠지 뽑기가 있습니다(2026-12-04 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '수원 금곡동 치이카와 굿즈샵 오밀조밀잡화점, 우사기 키링 득템' (2026-12-04)",
+          "url": "https://blog.naver.com/ygscsa/224503945433"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "weichai-goods-ak-suwon",
+      "name": "웨차이굿즈 수원 AK플라자점",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 수원시 팔달구 덕영대로 924",
+      "place": "AK플라자 수원점 5층 팝토피아",
+      "lat": 37.2655921,
+      "lng": 127.0001804,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "AK플라자 수원 5층 팝토피아 안 매장으로 치이카와 인형·디오라마·랜덤 상품이 있으나 종류는 많지 않습니다(2026-12-06 방문 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '수원 AK플라자 웨차이굿즈 치이카와 굿즈 재고 | 5층 방문 후기 (12월 6일 기준)' (2026-12-12)",
+          "url": "https://blog.naver.com/woonga23/224513393841"
+        },
+        {
+          "title": "네이버 블로그 '[수원 AK플라자 먼작귀 재고] 웨차이굿즈·더쿠·빅쏘갤러리' (2026-12-12)",
+          "url": "https://blog.naver.com/amica1107/224513468246"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "joniverse-yongin",
+      "name": "조니버스 (용인 처인구)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 용인시 처인구 명지로 24",
+      "place": "럭스나인상가 1층 146호",
+      "lat": 37.233972,
+      "lng": 127.1880227,
+      "geoPrecision": "exact",
+      "hours": "화~금 12:00~20:00, 주말·공휴일 11:00~20:00, 월요일 휴무",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "베이비 치이카와·일본 한정품·마스코트 키링이 많습니다(2026-11-30 후기). 입고 소식은 인스타그램에서 안내합니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '용인 치이카와 성지 조니버스 | 캐릭터 소품샵' (2026-11-30)",
+          "url": "https://blog.naver.com/dddd1233-/224497789156"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kekti-sanghyeon",
+      "name": "캑티 가챠샵 상현점",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 용인시 수지구 광교중앙로 308",
+      "place": "1층",
+      "lat": 37.2973701,
+      "lng": 127.0698255,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 가챠·자석 키링이 입고됩니다(2026-11-19 후기). 입고 일정은 매장 인스타그램 스토리로 안내합니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '용인 먼작귀 치이카와 굿즈 토벌 가챠샵 성공 11월 재입고 일정' (2026-11-19)",
+          "url": "https://blog.naver.com/kimne5184/224483880038"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kitsch-stationery-yongin",
+      "name": "키치문구샵 (용인 수지)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "경기",
+      "address": "경기 용인시 수지구 고기로 89",
+      "place": "상가동",
+      "lat": 37.3447487,
+      "lng": 127.0915322,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 매장으로 치이카와 굿즈와 치이카와 코너가 있다는 2026-11-14 후기가 있으나 비공식 상품이 섞여 있을 수 있음. 방문 전 위치 확인.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '용인 치이카와 키치문구샵 모몽가 키링 피규어' (2026-11-14)",
+          "url": "https://blog.naver.com/wol1312/224477192337"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "tcg-lounge-bucheon",
+      "name": "티씨지라운지 (부천 상동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 부천시 원미구 상동로 105",
+      "place": "5층 503호",
+      "lat": 37.5066933,
+      "lng": 126.7528128,
+      "geoPrecision": "exact",
+      "hours": "13:00~21:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "피규어·카드 매장으로 치이카와 피규어 구매 후기가 있습니다(2026-12-16).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '부천 치이카와 티씨지라운지｜아이와 피규어 고른 후기' (2026-12-16)",
+          "url": "https://blog.naver.com/heartqq3393/224516726348"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "pocopoco-ilsan",
+      "name": "포코포코 (일산 밤리단길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경기",
+      "address": "경기 고양시 일산동구 산두로 136",
+      "place": "1층",
+      "lat": 37.6698799,
+      "lng": 126.7855194,
+      "geoPrecision": "exact",
+      "hours": "월 정기휴무, 화~금 12:00~18:50, 토·일 12:00~19:00",
+      "phone": "0507-1384-9381",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "일산 소품샵 중 치이카와 굿즈가 가장 많다는 후기가 있으나(2026-12-14) 비공식 상품이 섞여 있을 수 있음. 단축 영업일은 인스타그램에서 확인해 주세요.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '일산 밤리단길 소품샵 포코포코 우사기 앉은 누이 토벌 성공' (2026-12-14)",
+          "url": "https://blog.naver.com/yeolsimhee123/224516336298"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "hiropin-moran",
+      "name": "히로핀 (모란)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "경기",
+      "address": "경기 성남시 중원구 제일로35번길 19",
+      "place": "지하층",
+      "lat": 37.4307795,
+      "lng": 127.1346255,
+      "geoPrecision": "exact",
+      "hours": "동절기(11~2월) 평일 15:30~19:00, 주말 13:00~19:30, 금요일 휴무",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "산리오·치이카와 등 캐릭터 상품을 판다는 2026-11-27 소개가 있으나 치이카와 판매 상품은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '성남 모란 골목길 지하 소품샵 히로핀' (2026-11-27)",
+          "url": "https://blog.naver.com/vacinema/224494603649"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gangmun-motungi-gangneung",
+      "name": "강문모퉁이 (강릉 강문해변)",
+      "type": "retailer",
+      "status": "open",
+      "region": "강원",
+      "address": "강원 강릉시 창해로350번길 23",
+      "place": "1층",
+      "lat": 37.7957914,
+      "lng": 128.9174328,
+      "geoPrecision": "exact",
+      "hours": "평일 10:00~21:00, 주말 10:00~22:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·랜덤 피규어·문구를 판매합니다(2026-10-30 후기 기준).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '강릉 치이카와 굿즈 구경 강문해변 소품샵 강문모퉁이' (2026-10-30)",
+          "url": "https://blog.naver.com/kimmi290/224458651848"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-chuncheon",
+      "name": "아트박스 춘천점",
+      "type": "retailer",
+      "status": "open",
+      "region": "강원",
+      "address": "강원 춘천시 명동길 16",
+      "place": null,
+      "lat": 37.8792498,
+      "lng": 127.7269411,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈 후기가 있습니다(2026-10-24 기준).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '춘천 아트박스 치이카와 토벌 하러 고고' (2026-10-24)",
+          "url": "https://blog.naver.com/beellla/224452098105"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "yeoni-treasure-wonju",
+      "name": "연이의보물섬 (원주 미로시장)",
+      "type": "retailer",
+      "status": "open",
+      "region": "강원",
+      "address": "강원 원주시 중앙시장길 6",
+      "place": "원주미로시장 2층 라동 3번길 65호",
+      "lat": 37.3500134,
+      "lng": 127.9491921,
+      "geoPrecision": "building",
+      "hours": "12:00~20:00",
+      "phone": "0507-1491-1113",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "원주미로시장 2층에서 일본 수입 정품 치이카와·하치와레·우사기·모몽가 인형을 판매합니다(2026-11-10 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '원주 치이카와 소품샵 일본 수입 정품 제품 파는 곳 원주시장' (2026-11-10)",
+          "url": "https://blog.naver.com/0226juj/224471964920"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "wolhwa-yeok-gangneung",
+      "name": "월화역 키덜트샵 (강릉)",
+      "type": "retailer",
+      "status": "open",
+      "region": "강원",
+      "address": "강원 강릉시 금성로11번길 21",
+      "place": null,
+      "lat": 37.7533676,
+      "lng": 128.9005165,
+      "geoPrecision": "exact",
+      "hours": "월~일 10:30~19:30 (휴게 11:30~12:00, 18:00~18:30)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 정품을 취급하는 소품샵으로 소개됩니다(2026-10-16 후기). 낮 휴게시간이 있습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '강릉 키덜트 소품샵 월화역 | 치이카와 토벌 후기' (2026-10-16)",
+          "url": "https://blog.naver.com/jsi0623/224443220300"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "happy-shop-manggwang-chuncheon",
+      "name": "해삐샵 만광점 (춘천 지하상가)",
+      "type": "retailer",
+      "status": "open",
+      "region": "강원",
+      "address": "강원 춘천시 중앙로 49-1",
+      "place": "춘천지하상가 다18",
+      "lat": 37.8805626,
+      "lng": 127.7280759,
+      "geoPrecision": "building",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "춘천지하상가 안 무인 소품샵으로 치이카와 제품(유부 쿠리·파우치·랜덤 피규어 등)이 자주 입고됩니다(2026-12-01 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '[춘천 소품샵] 치이카와 토벌 후기' (2026-12-01)",
+          "url": "https://blog.naver.com/gaaaammmm/224499838569"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "loweather-cheongju",
+      "name": "로웨더 (청주 성안길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "충북",
+      "address": "충북 청주시 상당구 사직대로361번길 27-1",
+      "place": "1층",
+      "lat": 36.6380821,
+      "lng": 127.4873419,
+      "geoPrecision": "exact",
+      "hours": "월~금 13:00~20:30, 토·일 12:30~20:30 (휴무는 인스타 확인)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "키티 상품 사이에 치이카와 굿즈가 조금씩 있습니다(2026-11-20 후기). 치이카와가 주력 상품은 아닙니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '청주 키티 치이카와 소품샵 로웨더' (2026-11-20)",
+          "url": "https://blog.naver.com/min8721026/224485326568"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sopumgayo-cheongju",
+      "name": "소품가요 (청주 운천동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "충북",
+      "address": "충북 청주시 흥덕구 직지대로743번길 18",
+      "place": "1층",
+      "lat": 36.6444616,
+      "lng": 127.4749606,
+      "geoPrecision": "exact",
+      "hours": "매일 12:00~19:00, 월요일 정기휴무",
+      "phone": "0507-1437-2260",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈 종류가 많다는 후기가 있습니다(2026-10-22 기준). 월요일은 정기 휴무입니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '청주 치이카와, 운천동 소품샵 소품가요' (2026-10-22)",
+          "url": "https://blog.naver.com/sema3006/224449814756"
+        },
+        {
+          "title": "네이버 블로그 '청주 치이카와 굿즈 가챠 소품샵 추천 소품가요'",
+          "url": "https://blog.naver.com/jiin261127/224486358533"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "merribel-cheonan",
+      "name": "메리벨 (천안역)",
+      "type": "retailer",
+      "status": "open",
+      "region": "충남",
+      "address": "충남 천안시 동남구 성황7길 13",
+      "place": "1층",
+      "lat": 36.8146318,
+      "lng": 127.1496268,
+      "geoPrecision": "exact",
+      "hours": "매일 13:00~20:00",
+      "phone": "0507-1308-9852",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 아크릴 키링·스탠드·스티커·미니 피규어와 가챠를 판매합니다(2026-11-26 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '천안 치이카와 토벌 | 천안역 메리벨' (2026-11-26)",
+          "url": "https://blog.naver.com/ju0925_/224493062183"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "archive9-asan",
+      "name": "아카이브9 (아산 탕정)",
+      "type": "retailer",
+      "status": "open",
+      "region": "충남",
+      "address": "충남 아산시 탕정면 매곡한들15길 34",
+      "place": "1층",
+      "lat": 36.7861151,
+      "lng": 127.0822347,
+      "geoPrecision": "exact",
+      "hours": "월~금 13:00~21:30, 토·일 12:00~21:30",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 키링 등을 판매하며 오픈런이 있었다는 후기가 있습니다(2026-12-03).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '아산 치이카와 토벌 | 탕정 아카이브9' (2026-12-03)",
+          "url": "https://blog.naver.com/ju0925_/224501934974"
+        },
+        {
+          "title": "네이버 블로그 '아산 탕정 아카이브9｜치이카와 키링 찾다가 엄마가 오픈런한 사연'",
+          "url": "https://blog.naver.com/really_18/224469970002"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "akiba-toy-cheonan",
+      "name": "아키바토이 (천안 신부동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "충남",
+      "address": "충남 천안시 동남구 먹거리10길 10",
+      "place": "지하 1층",
+      "lat": 36.8178015,
+      "lng": 127.1548525,
+      "geoPrecision": "exact",
+      "hours": "월~금 14:00~21:00, 토·일 12:00~21:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "피규어 소품샵으로 치이카와 키링·피규어를 판매합니다(2026-11-10 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '천안 신부동 피규어 소품샵 추천｜치이카와 키링부터 피규어까지' (2026-11-10)",
+          "url": "https://blog.naver.com/songhyeonnne/224471432572"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "jigujeongbok-cheonan",
+      "name": "지구정복 (천안 불당동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "충남",
+      "address": "충남 천안시 서북구 불당26로 100-20",
+      "place": "107호",
+      "lat": 36.8166171,
+      "lng": 127.1078296,
+      "geoPrecision": "exact",
+      "hours": "11:00~23:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형과 하치와레 팝콘통 뽑기 등을 판매합니다(2026-10-21 후기). 오픈 전 줄이 생길 수 있습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '천안 치이카와 소품샵 불당동 지구정복 후기' (2026-10-21)",
+          "url": "https://blog.naver.com/shyhjin/224449191480"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "jjokkom-jeonju",
+      "name": "쪼꼼 (전주 객사)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전북",
+      "address": "전북 전주시 완산구 전주객사4길 66",
+      "place": "1층",
+      "lat": 35.820775,
+      "lng": 127.1433019,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈와 2027 달력·포스터를 판매합니다(2026-11-02 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '전주 객사 치이카와 굿즈 토벌 소품샵 4군데' (2026-11-02)",
+          "url": "https://blog.naver.com/daily_0223/224462792207"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "cherrypeace-jeonju",
+      "name": "체리피스 (전주 객사)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전북",
+      "address": "전북 전주시 완산구 전주객사3길 46-10",
+      "place": "1층",
+      "lat": 35.8192438,
+      "lng": 127.142519,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와(먼작귀) 인형이 상당수 진열되어 있으며 판매하지 않는 품목도 있습니다(2026-11-02 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '전주 객사 치이카와 굿즈 토벌 소품샵 4군데' (2026-11-02)",
+          "url": "https://blog.naver.com/daily_0223/224462792207"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gaemigul-suncheon",
+      "name": "개미굴 소품샵 (순천)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전남",
+      "address": "전남 순천시 왕지4길 13-2",
+      "place": "3층(블로그 내 2층 표기도 있음)",
+      "lat": 34.9682134,
+      "lng": 127.5257101,
+      "geoPrecision": "exact",
+      "hours": "매일 15:00~20:00, 토·일 11:00부터",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와·키링·말랑이를 판매합니다(2026-12-10 후기). 층 표기가 3층과 2층으로 엇갈려 방문 전 확인이 필요합니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '순천 소품샵 개미굴 치이카와, 키링, 말랑이 등' (2026-12-10)",
+          "url": "https://blog.naver.com/wjthrwnd93/224511332193"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "bandit-star-mokpo",
+      "name": "반딧별 (목포 원도심)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전남",
+      "address": "전남 목포시 해안로173번길 36",
+      "place": null,
+      "lat": 34.7854148,
+      "lng": 126.3824158,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "무인 소품샵으로 치이카와·먼작귀 굿즈가 많다는 후기가 2건 있습니다(2026-10-30, 2026-11-24).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '전남 목포 치이카와 소품샵 먼작귀 굿즈 쌓여있는 반딧별' (2026-10-30)",
+          "url": "https://blog.naver.com/grb_080913/224455861269"
+        },
+        {
+          "title": "네이버 블로그 '목포 소품샵 추천｜반딧별·푼푼' (2026-11-24)",
+          "url": "https://blog.naver.com/jinjin_mouse/224490196696"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "allgoodthings-yeosu",
+      "name": "올굿띵스 소품기념품가게 (여수)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전남",
+      "address": "전남 여수시 중앙로 66-1",
+      "place": "2층",
+      "lat": 34.7398982,
+      "lng": 127.7348659,
+      "geoPrecision": "exact",
+      "hours": "10:30~19:00, 휴무 없음",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈 매장으로 소개됩니다(2026-11 후기). 상품 종류는 후기마다 다릅니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '여수 소품샵 올굿띵스 소품기념품가게 후기' (2026-11-26)",
+          "url": "https://blog.naver.com/yjllow/224493788374"
+        },
+        {
+          "title": "네이버 블로그 '여수 치이카와 인형 찾았다! 올굿띵스·이웃집잡화점' (2026-11-14)",
+          "url": "https://blog.naver.com/luck0110/224477116633"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "toka-shop-mokpo",
+      "name": "토카샵 (목포 평화광장)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전남",
+      "address": "전남 목포시 평화로73번길 21-1",
+      "place": "2층 202호",
+      "lat": 34.798191,
+      "lng": 126.431392,
+      "geoPrecision": "exact",
+      "hours": "13:00~23:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 마스코트 인형(30,000원) 구매 후기가 있습니다(2026-11-14).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '[소품샵/목포]토카샵 - 귀여운 고양이와 치이카와가 있는 아기자기한 공간' (2026-11-14)",
+          "url": "https://blog.naver.com/ourfondspot/224477147209"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "toontoon-suncheon",
+      "name": "툰툰 소품샵 (순천 중앙동)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전남",
+      "address": "전남 순천시 시민로 40",
+      "place": "101호",
+      "lat": 34.9533311,
+      "lng": 127.4862364,
+      "geoPrecision": "exact",
+      "hours": "수~일 12:00~19:00, 화 12:00~16:00, 월요일 휴무",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 인형·볼펜·샤프·수정테이프·스티커·아크릴 키링을 구매했다는 2026-11-06 후기가 있습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '[순천 툰툰 소품샵] 먼작귀 치이카와 굿즈 토벌 후기' (2026-11-06)",
+          "url": "https://blog.naver.com/ekal1526/224466700430"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "funfun-mokpo",
+      "name": "푼푼 (목포)",
+      "type": "retailer",
+      "status": "open",
+      "region": "전남",
+      "address": "전남 목포시 영산로75번길 13-5",
+      "place": "1층",
+      "lat": 34.7904395,
+      "lng": 126.3842479,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 모니터 랜덤 피규어를 샀고 치이카와 굿즈 할인 중이었다는 2026-11-24 후기가 있습니다. 공식 굿즈와 수제 굿즈를 함께 판매해 비공식 상품이 섞여 있을 수 있음.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '목포 소품샵 추천｜반딧별·푼푼 치이카와 먼작귀 굿즈 쇼핑' (2026-11-24)",
+          "url": "https://blog.naver.com/jinjin_mouse/224490196696"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "goods-pick-store-gyeongju",
+      "name": "굿즈픽스토어 (경주 황리단길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경북",
+      "address": "경북 경주시 포석로 1066",
+      "place": null,
+      "lat": 35.8360888,
+      "lng": 129.209718,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈(먼작귀 포스터·한복 입은 치이카와 등)를 판매합니다(2026-11-23 후기). 대원미디어 공식샵은 아닙니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '경주 황리단길 치이카와 토벌 굿즈픽스토어' (2026-11-23)",
+          "url": "https://blog.naver.com/diazno/224488042944"
+        },
+        {
+          "title": "네이버 블로그 '[황리단길 소품샵] 경주에서 먼작귀 치이카와 토벌' (2026-10-15)",
+          "url": "https://blog.naver.com/freely_jh/224442765380"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nanari-gyeongju",
+      "name": "나나리 소품샵 (경주 황리단길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경북",
+      "address": "경북 경주시 포석로1095번길 38",
+      "place": "102호",
+      "lat": 35.8369067,
+      "lng": 129.2075741,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 정품 굿즈(ANA 기장 우사기 등)를 판매합니다(2026-11-12 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '[경주/황리단길] 치이카와 정품 굿즈 소품샵 나나리' (2026-11-12)",
+          "url": "https://blog.naver.com/bbulogggg/224473909200"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "thanks-a-lot-pohang",
+      "name": "땡스얼랏 (포항 영일대)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경북",
+      "address": "경북 포항시 북구 환호공원길 13",
+      "place": null,
+      "lat": 36.0678249,
+      "lng": 129.390947,
+      "geoPrecision": "exact",
+      "hours": "매일 12:00~19:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 발매트·무드등·스티커·피규어 등 종류가 많다는 후기가 있습니다(2026-12-07).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '포항 치이카와 소품샵 | 핑키핑키 & 땡스얼랏 방문기' (2026-12-07)",
+          "url": "https://blog.naver.com/wooyu_log/224507420541"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "billy-button-gumi",
+      "name": "빌리버튼 (구미역 앞)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경북",
+      "address": "경북 구미시 금오시장로 5",
+      "place": "1층",
+      "lat": 36.12562,
+      "lng": 128.3403285,
+      "geoPrecision": "building",
+      "hours": "화~일 11:30~18:00, 월요일 휴무",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "카페 운영은 2026-09-27에 끝나 현재 소품샵만 운영합니다. 치이카와 노트·메모지·스티커 등 문구류 위주이며 마스코트 인형은 없습니다(2026-12-09 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '구미 소품샵 빌리버튼, 치이카와 굿즈도 있어요!' (2026-12-09)",
+          "url": "https://blog.naver.com/daso2085/224509099020"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "adult-park-gumi",
+      "name": "어른이대공원 구미점",
+      "type": "retailer",
+      "status": "open",
+      "region": "경북",
+      "address": "경북 구미시 문화로 15",
+      "place": "2층",
+      "lat": 36.1293354,
+      "lng": 128.3331414,
+      "geoPrecision": "exact",
+      "hours": "매일 12:00~22:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형·키링 종류가 많고 대기가 없었다는 후기가 있습니다(2026-11-07).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '[구미 치이카와] 어른이대공원 구미점' (2026-11-07)",
+          "url": "https://blog.naver.com/eyeahh/224468477774"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "pinky-pinky-pohang",
+      "name": "핑키핑키 (포항 영일대)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경북",
+      "address": "경북 포항시 북구 학전로 76",
+      "place": "삼경종합상가",
+      "lat": 36.05928,
+      "lng": 129.3755929,
+      "geoPrecision": "exact",
+      "hours": "매일 13:00~20:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 런치타임·파자마파티 소프비 구매 후기와 인어섬 인형이 있었다는 2026-12-07 후기가 있습니다. 정확한 구매 시점은 알 수 없습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '포항 치이카와 소품샵 | 핑키핑키 & 땡스얼랏 방문기' (2026-12-07)",
+          "url": "https://blog.naver.com/wooyu_log/224507420541"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "gloat-changwon",
+      "name": "글로엣 & 가챠 (창원 가로수길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 창원시 성산구 창이대로478번길 16-22",
+      "place": null,
+      "lat": 35.2377804,
+      "lng": 128.6848032,
+      "geoPrecision": "exact",
+      "hours": "평일 11:00~20:00, 주말 11:00~20:30",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와·하치와레·우사기 자석 키링 구매 후기가 있습니다(2026-11-26).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '글로엣 창원 가로수길 소품샵, 먼작귀 치이카와 하치와레 우사기 자석키링' (2026-11-26)",
+          "url": "https://blog.naver.com/ohmymuze/224493819007"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dazzling-changwon",
+      "name": "다즐링 소품샵 (창원 시티세븐)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 창원시 성산구 원이대로 320",
+      "place": "시티세븐 1층 120호",
+      "lat": 35.2402855,
+      "lng": 128.652936,
+      "geoPrecision": "exact",
+      "hours": "11:00~21:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "시티세븐 1층에서 먼작귀 키링·인형을 판매합니다(2026-12-10 후기). 정품과 가품이 섞여 있을 수 있다는 언급이 있어 비공식 상품이 섞여 있을 수 있음.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '창원 치이카와 인형 시티세븐 소품샵 추천' (2026-12-10)",
+          "url": "https://blog.naver.com/ally275/224511090270"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "daily-stay-jinju",
+      "name": "데일리스테이 (진주)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 진주시 영천강로119번길 27-47",
+      "place": "1층",
+      "lat": 35.1724778,
+      "lng": 128.1372921,
+      "geoPrecision": "exact",
+      "hours": "매일 10:30~21:30",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈가 많은 진주 소품샵으로 소개됩니다(2026-11-13 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '치이카와 천국 진주소품샵 데일리스테이' (2026-11-13)",
+          "url": "https://blog.naver.com/eunju880422/224475448166"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "minko-archive-changwon",
+      "name": "밍코아카이브 (창원 가로수길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 창원시 성산구 용호로 105",
+      "place": "지하 1층",
+      "lat": 35.2375358,
+      "lng": 128.6829461,
+      "geoPrecision": "exact",
+      "hours": "매일 12:00~20:00",
+      "phone": "0507-1400-6559",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "방문했을 때 치이카와 굿즈를 볼 수 있었다는 2026-11-26 후기가 있습니다. 구체적인 상품은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '창원 치이카와 굿즈 파는 곳 찾았다! 가로수길 소품샵 밍코아카이브' (2026-11-26)",
+          "url": "https://blog.naver.com/canyoublog/224493367356"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "ppojjak-jinju",
+      "name": "뽀짝상점 (진주 경상대 앞)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 진주시 진주대로542번길 9-7",
+      "place": "1층",
+      "lat": 35.1549383,
+      "lng": 128.1086321,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 소품샵으로 소개됩니다(2026-10-29 후기). 방문 전 영업 여부를 확인해 주세요.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '진주 치이카와 경상대 소품샵 뽀짝상점, 보게트' (2026-10-29)",
+          "url": "https://blog.naver.com/5004sola/224458265550"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "acha-space-changwon",
+      "name": "아차공간 (창원)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 창원시 의창구 창원대로 386",
+      "place": "1동 2층 201호(3층)",
+      "lat": 35.2346874,
+      "lng": 128.6396654,
+      "geoPrecision": "exact",
+      "hours": "주말 운영(방문 전 인스타·네이버 확인)",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈와 우사기 인형핀 뽑기가 있으나 평일에는 닫는 경우가 많아 방문 전 확인이 필요합니다(2026-12-08 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '창원 숨겨진 치이카와 굿즈 소품샵 아차공간' (2026-12-08)",
+          "url": "https://blog.naver.com/dmshan/224508448720"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "artbox-gimhae-oedong",
+      "name": "아트박스 김해외동점",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 김해시 내외중앙로 50",
+      "place": null,
+      "lat": 35.2343685,
+      "lng": 128.8668631,
+      "geoPrecision": "exact",
+      "hours": "매일 10:30~22:00",
+      "phone": "0507-1371-0791",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 굿즈(우산 피규어 등)를 판매합니다(2026-11-23 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '김해 먼작귀 치이카와 토벌 아트박스 김해외동점' (2026-11-23)",
+          "url": "https://blog.naver.com/cyj9093/224488085921"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "katsutadai-gimhae",
+      "name": "카츠타다이 (김해 봉리단길)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 김해시 봉황대길 23",
+      "place": "1층",
+      "lat": 35.2280664,
+      "lng": 128.8763694,
+      "geoPrecision": "exact",
+      "hours": "매일 13:00~20:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "김해 치이카와 굿즈 성지로 소개됩니다(2026-10-31 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '김해 치이카와 굿즈 성지 카츠타다이 소품샵' (2026-10-31)",
+          "url": "https://blog.naver.com/aleldeice/224459866978"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "kiki-shop-jinju",
+      "name": "키키상점 (진주 시내)",
+      "type": "retailer",
+      "status": "open",
+      "region": "경남",
+      "address": "경남 진주시 진주대로1079번길 6",
+      "place": null,
+      "lat": 35.1958799,
+      "lng": 128.0826245,
+      "geoPrecision": "exact",
+      "hours": "매일 10:00~22:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "80평 규모 매장으로 치이카와 랜덤깡이 있으나 일부는 비공식 상품 같다는 언급이 있어 비공식 상품이 섞여 있을 수 있음(2026-12-01 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '진주 시내 80평 소품샵 산리오 치이카와 파는 키키상점 후기' (2026-12-01)",
+          "url": "https://blog.naver.com/happygong6/224499215054"
+        },
+        {
+          "title": "네이버 블로그 '진주 소품샵 키키상점 귀여운 캐릭터 소품'",
+          "url": "https://blog.naver.com/dbrud6860/224508705019"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "nuri-friends-aewol",
+      "name": "누리프렌즈카페인제주 (애월)",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "제주",
+      "address": "제주특별자치도 제주시 애월읍 유수암평화길 162",
+      "place": "1층",
+      "lat": 33.4297931,
+      "lng": 126.4088269,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "카페 겸 소품샵 1층에 짱구·산리오·미피·치이카와 등 캐릭터 소품이 있다는 2026-11-27 후기가 있으나 치이카와 상품명은 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '애월 가볼만한 곳 누리프렌즈카페인제주 치이카와 몬치치 소품샵' (2026-11-27)",
+          "url": "https://blog.naver.com/isy0621/224492739174"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dokodoko-club-aewol",
+      "name": "도코도코클럽",
+      "type": "retailer",
+      "status": "unverified",
+      "region": "제주",
+      "address": "제주특별자치도 제주시 애월읍 일주서로 6365",
+      "place": "1층 101호",
+      "lat": 33.4492324,
+      "lng": 126.3084542,
+      "geoPrecision": "approx",
+      "hours": "11:00~19:00 (수·목 휴무)",
+      "phone": "0507-1378-6365",
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "애월의 일본 감성 소품샵으로 매장 영업은 2026-12-04 방문 후기로 확인됩니다. 치이카와 취급은 날짜 없는 소개 글뿐이라 현재 취급 여부는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "맘맘 '도코도코클럽' 장소 페이지(날짜 미표기)",
+          "url": "https://mom-mom.net/travel/places/6a4c5329da06d130a388d98a"
+        },
+        {
+          "title": "매장 주소(행정 인허가 기반)",
+          "url": "https://dining.ayo.pe.kr/cafe/acd504377ca3567537a8c3b14b09f911"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "sorangasi-seogwipo",
+      "name": "소랑아시 (서귀포 중문)",
+      "type": "retailer",
+      "status": "open",
+      "region": "제주",
+      "address": "제주특별자치도 서귀포시 중문관광로 27",
+      "place": "제주오성",
+      "lat": 33.255703,
+      "lng": 126.4146595,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 우사기 피규어·랜덤 상품이 인기라는 후기가 있습니다(2026-11-21).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '먼작귀 우사기 하나에 제주 소랑아시 소품샵이 뒤집어졌다!' (2026-11-21)",
+          "url": "https://blog.naver.com/sorangasi_jeju/224485704272"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "cebuatua-jeju",
+      "name": "쎄뿌아뚜아 (제주시청 근처)",
+      "type": "retailer",
+      "status": "open",
+      "region": "제주",
+      "address": "제주특별자치도 제주시 동광로 39",
+      "place": "2층",
+      "lat": 33.5026675,
+      "lng": 126.5329148,
+      "geoPrecision": "exact",
+      "hours": "13:00~19:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 스티커를 샀고 키링·피규어도 있었다는 2026-12-04 후기가 있으나 지금도 있는지는 확인되지 않았습니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '제주 치이카와 먼작귀 소품샵 세 곳 정리' (2026-12-04)",
+          "url": "https://blog.naver.com/dawn_0_0/224504122663"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "woody-birdy-jeju",
+      "name": "우디버디 (제주공항 근처)",
+      "type": "retailer",
+      "status": "open",
+      "region": "제주",
+      "address": "제주특별자치도 제주시 북성로 31",
+      "place": "1층",
+      "lat": 33.5156957,
+      "lng": 126.5216282,
+      "geoPrecision": "exact",
+      "hours": "월 11:00~19:30, 화~일 11:00~20:00",
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "치이카와 인형과 소품을 판매합니다(2026-12-11 후기).",
+      "sources": [
+        {
+          "title": "네이버 블로그 '제주공항 근처 소품샵 우디버디, 치이카와 인형과 귀여운 소품' (2026-12-11)",
+          "url": "https://blog.naver.com/dookongblog/224512134726"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "loungej-jeju-airport",
+      "name": "제이샵 라운지제이 (제주공항점)",
+      "type": "retailer",
+      "status": "open",
+      "region": "제주",
+      "address": "제주특별자치도 제주시 서해안로 360",
+      "place": "제이샵 제주공항점",
+      "lat": 33.5106168,
+      "lng": 126.4833987,
+      "geoPrecision": "exact",
+      "hours": null,
+      "phone": null,
+      "startDate": null,
+      "endDate": null,
+      "reservation": null,
+      "note": "먼작귀 문구·미니 피규어·키링을 판매하며 치이카와 인형은 없었다는 후기가 있습니다(2026-12-04). 산리오 중심 매장입니다.",
+      "sources": [
+        {
+          "title": "네이버 블로그 '제주 치이카와 먼작귀 소품샵 세 곳 정리' (2026-12-04)",
+          "url": "https://blog.naver.com/dawn_0_0/224504122663"
+        }
+      ],
+      "checkedAt": "2026-12-17"
+    }
+  ]
+}
